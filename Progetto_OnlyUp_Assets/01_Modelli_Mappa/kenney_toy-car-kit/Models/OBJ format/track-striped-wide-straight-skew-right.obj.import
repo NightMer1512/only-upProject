@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://moipt2f5sewh"
+path="res://.godot/imported/track-striped-wide-straight-skew-right.obj-0343be10c2fd11a83194111b0034308b.mesh"
+
+[deps]
+
+files=["res://.godot/imported/track-striped-wide-straight-skew-right.obj-0343be10c2fd11a83194111b0034308b.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_toy-car-kit/Models/OBJ format/track-striped-wide-straight-skew-right.obj"
+dest_files=["res://.godot/imported/track-striped-wide-straight-skew-right.obj-0343be10c2fd11a83194111b0034308b.mesh", "res://.godot/imported/track-striped-wide-straight-skew-right.obj-0343be10c2fd11a83194111b0034308b.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://bs8kva4yevh"]
+
+[ext_resource type="PackedScene" uid="uid://p4u5t1hd1bj" path="res://player.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://cr0cq5rcavrwj" path="res://OnlyUp_Assets_Organizzati/Mappe_3D/Medieval Village MegaKit[Standard]/free_low_poly_forest.glb" id="2_0xm2m"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_ig7tw"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0xm2m"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_0xm2m"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_h2yge"]
+
+[node name="Main" type="Node3D" unique_id=557617525]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=2007500544]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -41.34554, 32.78024)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=365701667]
+
+[node name="CharacterBody3D" parent="." unique_id=1413769604 instance=ExtResource("1_ig7tw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.3931046, 35.995583)
+
+[node name="Floor" type="StaticBody3D" parent="." unique_id=939901379]
+visible = false
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Floor" unique_id=1297912303]
+transform = Transform3D(50, 0, 0, 0, 1, 0, 0, 0, 50, 0, 0, 0)
+visible = false
+mesh = SubResource("BoxMesh_ig7tw")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Floor" unique_id=1724785953]
+transform = Transform3D(50, 0, 0, 0, 1, 0, 0, 0, 50, 0, 0, 0)
+visible = false
+shape = SubResource("BoxShape3D_0xm2m")
+
+[node name="Platform1" type="StaticBody3D" parent="." unique_id=568340470]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, -6)
+visible = false
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Platform1" unique_id=1578826502]
+transform = Transform3D(4, 0, 0, 0, 0.3, 0, 0, 0, 4, 0, 0, 0)
+visible = false
+mesh = SubResource("BoxMesh_0xm2m")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Platform1" unique_id=1267136450]
+transform = Transform3D(4, 0, 0, 0, 0.3, 0, 0, 0, 4, 0, 0, 0)
+visible = false
+shape = SubResource("BoxShape3D_h2yge")
+
+[node name="Sketchfab_Scene" parent="." unique_id=756855329 instance=ExtResource("2_0xm2m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 31.933884, -6)

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://biesaur82m00i"
+path="res://.godot/imported/jingles_HIT14.ogg-ffc191e492727a8354b24618f1356081.oggvorbisstr"
+
+[deps]
+
+source_file="res://Progetto_OnlyUp_Assets/03_Suoni_e_Musica/kenney_music-jingles/Audio/Hit jingles/jingles_HIT14.ogg"
+dest_files=["res://.godot/imported/jingles_HIT14.ogg-ffc191e492727a8354b24618f1356081.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

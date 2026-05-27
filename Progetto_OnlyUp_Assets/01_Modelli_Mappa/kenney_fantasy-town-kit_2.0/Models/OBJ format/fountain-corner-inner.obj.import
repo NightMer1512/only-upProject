@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dyej104yd7k1o"
+path="res://.godot/imported/fountain-corner-inner.obj-08235e8758194ca3952bf2f9bfee266b.mesh"
+
+[deps]
+
+files=["res://.godot/imported/fountain-corner-inner.obj-08235e8758194ca3952bf2f9bfee266b.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_fantasy-town-kit_2.0/Models/OBJ format/fountain-corner-inner.obj"
+dest_files=["res://.godot/imported/fountain-corner-inner.obj-08235e8758194ca3952bf2f9bfee266b.mesh", "res://.godot/imported/fountain-corner-inner.obj-08235e8758194ca3952bf2f9bfee266b.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://eimbywegwedk"
+path="res://.godot/imported/pear-half.obj-b16121e5496fbe3b0ae0ae87e4f6efee.mesh"
+
+[deps]
+
+files=["res://.godot/imported/pear-half.obj-b16121e5496fbe3b0ae0ae87e4f6efee.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_food-kit/Models/OBJ format/pear-half.obj"
+dest_files=["res://.godot/imported/pear-half.obj-b16121e5496fbe3b0ae0ae87e4f6efee.mesh", "res://.godot/imported/pear-half.obj-b16121e5496fbe3b0ae0ae87e4f6efee.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://ceprihhvdbhcm"
+path="res://.godot/imported/indicator-square-b.obj-c7cbcf14d534f8b55c98f26285f29148.mesh"
+
+[deps]
+
+files=["res://.godot/imported/indicator-square-b.obj-c7cbcf14d534f8b55c98f26285f29148.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_prototype-kit/Models/OBJ format/indicator-square-b.obj"
+dest_files=["res://.godot/imported/indicator-square-b.obj-c7cbcf14d534f8b55c98f26285f29148.mesh", "res://.godot/imported/indicator-square-b.obj-c7cbcf14d534f8b55c98f26285f29148.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

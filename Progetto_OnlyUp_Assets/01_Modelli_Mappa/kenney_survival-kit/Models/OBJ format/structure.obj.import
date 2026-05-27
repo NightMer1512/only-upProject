@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://d2nm5740m7v3l"
+path="res://.godot/imported/structure.obj-0451cf0d91a9c06167026c0e60dab90e.mesh"
+
+[deps]
+
+files=["res://.godot/imported/structure.obj-0451cf0d91a9c06167026c0e60dab90e.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_survival-kit/Models/OBJ format/structure.obj"
+dest_files=["res://.godot/imported/structure.obj-0451cf0d91a9c06167026c0e60dab90e.mesh", "res://.godot/imported/structure.obj-0451cf0d91a9c06167026c0e60dab90e.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://d35ty3nfrhj1x"
+path="res://.godot/imported/tree-autumn.obj-7a04b4d3c40c275a22df45389d1f972c.mesh"
+
+[deps]
+
+files=["res://.godot/imported/tree-autumn.obj-7a04b4d3c40c275a22df45389d1f972c.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_survival-kit/Models/OBJ format/tree-autumn.obj"
+dest_files=["res://.godot/imported/tree-autumn.obj-7a04b4d3c40c275a22df45389d1f972c.mesh", "res://.godot/imported/tree-autumn.obj-7a04b4d3c40c275a22df45389d1f972c.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

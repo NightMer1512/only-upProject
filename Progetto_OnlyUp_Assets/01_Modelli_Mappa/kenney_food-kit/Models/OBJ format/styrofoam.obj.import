@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b70qxbuhqt41p"
+path="res://.godot/imported/styrofoam.obj-fd70a4508fa081d57cc68e5e3625de67.mesh"
+
+[deps]
+
+files=["res://.godot/imported/styrofoam.obj-fd70a4508fa081d57cc68e5e3625de67.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_food-kit/Models/OBJ format/styrofoam.obj"
+dest_files=["res://.godot/imported/styrofoam.obj-fd70a4508fa081d57cc68e5e3625de67.mesh", "res://.godot/imported/styrofoam.obj-fd70a4508fa081d57cc68e5e3625de67.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

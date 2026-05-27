@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://coxvmpiyrwj8a"
+path="res://.godot/imported/railroad-damaged-straight-bend.obj-ee6a2b3ab3a53ad049573123e77a3923.mesh"
+
+[deps]
+
+files=["res://.godot/imported/railroad-damaged-straight-bend.obj-ee6a2b3ab3a53ad049573123e77a3923.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_train-kit/Models/OBJ format/railroad-damaged-straight-bend.obj"
+dest_files=["res://.godot/imported/railroad-damaged-straight-bend.obj-ee6a2b3ab3a53ad049573123e77a3923.mesh", "res://.godot/imported/railroad-damaged-straight-bend.obj-ee6a2b3ab3a53ad049573123e77a3923.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

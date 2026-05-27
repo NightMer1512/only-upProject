@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bwld2sxr6x4wh"
+path="res://.godot/imported/railroad-corner-large-ramp.obj-65bd2b8c55cd97b8b6f1a73fc3b71aca.mesh"
+
+[deps]
+
+files=["res://.godot/imported/railroad-corner-large-ramp.obj-65bd2b8c55cd97b8b6f1a73fc3b71aca.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_train-kit/Models/OBJ format/railroad-corner-large-ramp.obj"
+dest_files=["res://.godot/imported/railroad-corner-large-ramp.obj-65bd2b8c55cd97b8b6f1a73fc3b71aca.mesh", "res://.godot/imported/railroad-corner-large-ramp.obj-65bd2b8c55cd97b8b6f1a73fc3b71aca.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

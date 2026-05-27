@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cjjfxe3n76oql"
+path="res://.godot/imported/track-narrow-looping.obj-f38a08576d8069ebb6debe8f56262dfc.mesh"
+
+[deps]
+
+files=["res://.godot/imported/track-narrow-looping.obj-f38a08576d8069ebb6debe8f56262dfc.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_toy-car-kit/Models/OBJ format/track-narrow-looping.obj"
+dest_files=["res://.godot/imported/track-narrow-looping.obj-f38a08576d8069ebb6debe8f56262dfc.mesh", "res://.godot/imported/track-narrow-looping.obj-f38a08576d8069ebb6debe8f56262dfc.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

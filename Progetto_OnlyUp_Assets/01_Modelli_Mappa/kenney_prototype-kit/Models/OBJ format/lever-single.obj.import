@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://ct6dfv6t3g6bp"
+path="res://.godot/imported/lever-single.obj-a14cadd822ce65108f1ab633466876ad.mesh"
+
+[deps]
+
+files=["res://.godot/imported/lever-single.obj-a14cadd822ce65108f1ab633466876ad.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_prototype-kit/Models/OBJ format/lever-single.obj"
+dest_files=["res://.godot/imported/lever-single.obj-a14cadd822ce65108f1ab633466876ad.mesh", "res://.godot/imported/lever-single.obj-a14cadd822ce65108f1ab633466876ad.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

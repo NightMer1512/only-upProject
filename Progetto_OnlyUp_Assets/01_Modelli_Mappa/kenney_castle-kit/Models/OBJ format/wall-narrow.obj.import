@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://c4ujys4oekt1n"
+path="res://.godot/imported/wall-narrow.obj-9b83a0f2f70a544866f3aee616a8a904.mesh"
+
+[deps]
+
+files=["res://.godot/imported/wall-narrow.obj-9b83a0f2f70a544866f3aee616a8a904.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_castle-kit/Models/OBJ format/wall-narrow.obj"
+dest_files=["res://.godot/imported/wall-narrow.obj-9b83a0f2f70a544866f3aee616a8a904.mesh", "res://.godot/imported/wall-narrow.obj-9b83a0f2f70a544866f3aee616a8a904.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

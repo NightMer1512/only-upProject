@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bqm3kyn5wayr4"
+path="res://.godot/imported/hay-bale-bundled.obj-a65a2c0b5e6a8441a1fb0b1227b465c8.mesh"
+
+[deps]
+
+files=["res://.godot/imported/hay-bale-bundled.obj-a65a2c0b5e6a8441a1fb0b1227b465c8.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_graveyard-kit_5.0/Models/OBJ format/hay-bale-bundled.obj"
+dest_files=["res://.godot/imported/hay-bale-bundled.obj-a65a2c0b5e6a8441a1fb0b1227b465c8.mesh", "res://.godot/imported/hay-bale-bundled.obj-a65a2c0b5e6a8441a1fb0b1227b465c8.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

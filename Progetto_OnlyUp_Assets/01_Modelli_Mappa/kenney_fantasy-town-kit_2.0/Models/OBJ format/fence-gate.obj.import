@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://3bc5odop5f3s"
+path="res://.godot/imported/fence-gate.obj-7dc7a53a76a70f319b8e964b3971963c.mesh"
+
+[deps]
+
+files=["res://.godot/imported/fence-gate.obj-7dc7a53a76a70f319b8e964b3971963c.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_fantasy-town-kit_2.0/Models/OBJ format/fence-gate.obj"
+dest_files=["res://.godot/imported/fence-gate.obj-7dc7a53a76a70f319b8e964b3971963c.mesh", "res://.godot/imported/fence-gate.obj-7dc7a53a76a70f319b8e964b3971963c.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

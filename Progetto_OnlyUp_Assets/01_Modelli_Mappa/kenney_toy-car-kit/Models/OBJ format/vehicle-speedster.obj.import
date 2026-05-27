@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://d3n5l0m4hckr"
+path="res://.godot/imported/vehicle-speedster.obj-25c94c9f30744993cd9e7f9a1b7c1423.mesh"
+
+[deps]
+
+files=["res://.godot/imported/vehicle-speedster.obj-25c94c9f30744993cd9e7f9a1b7c1423.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_toy-car-kit/Models/OBJ format/vehicle-speedster.obj"
+dest_files=["res://.godot/imported/vehicle-speedster.obj-25c94c9f30744993cd9e7f9a1b7c1423.mesh", "res://.godot/imported/vehicle-speedster.obj-25c94c9f30744993cd9e7f9a1b7c1423.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

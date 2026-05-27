@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cjqyp5e6qbn2t"
+path="res://.godot/imported/pumpkin.obj-a57d7a363074d07a44c3c71cdbfc5c0f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/pumpkin.obj-a57d7a363074d07a44c3c71cdbfc5c0f.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_food-kit/Models/OBJ format/pumpkin.obj"
+dest_files=["res://.godot/imported/pumpkin.obj-a57d7a363074d07a44c3c71cdbfc5c0f.mesh", "res://.godot/imported/pumpkin.obj-a57d7a363074d07a44c3c71cdbfc5c0f.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

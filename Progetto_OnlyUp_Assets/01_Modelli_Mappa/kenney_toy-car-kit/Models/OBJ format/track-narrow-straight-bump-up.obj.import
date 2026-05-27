@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://ble16i4hoe7iy"
+path="res://.godot/imported/track-narrow-straight-bump-up.obj-10561a007f83f5545838aca2b63dffa7.mesh"
+
+[deps]
+
+files=["res://.godot/imported/track-narrow-straight-bump-up.obj-10561a007f83f5545838aca2b63dffa7.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_toy-car-kit/Models/OBJ format/track-narrow-straight-bump-up.obj"
+dest_files=["res://.godot/imported/track-narrow-straight-bump-up.obj-10561a007f83f5545838aca2b63dffa7.mesh", "res://.godot/imported/track-narrow-straight-bump-up.obj-10561a007f83f5545838aca2b63dffa7.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

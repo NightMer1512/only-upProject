@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bw3p3eg2x6j20"
+path="res://.godot/imported/kart-oopi.obj-28ea1084e2470a4f9b859e81350a70f7.mesh"
+
+[deps]
+
+files=["res://.godot/imported/kart-oopi.obj-28ea1084e2470a4f9b859e81350a70f7.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_car-kit/Models/OBJ format/kart-oopi.obj"
+dest_files=["res://.godot/imported/kart-oopi.obj-28ea1084e2470a4f9b859e81350a70f7.mesh", "res://.godot/imported/kart-oopi.obj-28ea1084e2470a4f9b859e81350a70f7.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

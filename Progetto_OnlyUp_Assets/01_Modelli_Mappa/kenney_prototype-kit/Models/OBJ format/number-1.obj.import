@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://rcehc6lturrn"
+path="res://.godot/imported/number-1.obj-7e4865d1689dde3802f794ebb9fb8a1d.mesh"
+
+[deps]
+
+files=["res://.godot/imported/number-1.obj-7e4865d1689dde3802f794ebb9fb8a1d.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_prototype-kit/Models/OBJ format/number-1.obj"
+dest_files=["res://.godot/imported/number-1.obj-7e4865d1689dde3802f794ebb9fb8a1d.mesh", "res://.godot/imported/number-1.obj-7e4865d1689dde3802f794ebb9fb8a1d.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

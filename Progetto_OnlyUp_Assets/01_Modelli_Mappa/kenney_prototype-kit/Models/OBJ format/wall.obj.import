@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://ct66q06n501ki"
+path="res://.godot/imported/wall.obj-d6b3d206589a6030615a6eae20764c26.mesh"
+
+[deps]
+
+files=["res://.godot/imported/wall.obj-d6b3d206589a6030615a6eae20764c26.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_prototype-kit/Models/OBJ format/wall.obj"
+dest_files=["res://.godot/imported/wall.obj-d6b3d206589a6030615a6eae20764c26.mesh", "res://.godot/imported/wall.obj-d6b3d206589a6030615a6eae20764c26.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

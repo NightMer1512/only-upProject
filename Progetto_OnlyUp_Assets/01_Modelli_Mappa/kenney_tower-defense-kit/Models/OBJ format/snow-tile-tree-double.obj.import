@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://sl1q4f3t5t77"
+path="res://.godot/imported/snow-tile-tree-double.obj-f3d5d2fba8c86769732ac6748df99873.mesh"
+
+[deps]
+
+files=["res://.godot/imported/snow-tile-tree-double.obj-f3d5d2fba8c86769732ac6748df99873.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_tower-defense-kit/Models/OBJ format/snow-tile-tree-double.obj"
+dest_files=["res://.godot/imported/snow-tile-tree-double.obj-f3d5d2fba8c86769732ac6748df99873.mesh", "res://.godot/imported/snow-tile-tree-double.obj-f3d5d2fba8c86769732ac6748df99873.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

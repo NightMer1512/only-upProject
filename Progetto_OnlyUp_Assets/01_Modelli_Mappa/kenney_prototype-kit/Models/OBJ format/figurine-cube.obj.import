@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://kqucmu3jk1xh"
+path="res://.godot/imported/figurine-cube.obj-546907e7a61ccf7c58ad9f3af103db5f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/figurine-cube.obj-546907e7a61ccf7c58ad9f3af103db5f.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_prototype-kit/Models/OBJ format/figurine-cube.obj"
+dest_files=["res://.godot/imported/figurine-cube.obj-546907e7a61ccf7c58ad9f3af103db5f.mesh", "res://.godot/imported/figurine-cube.obj-546907e7a61ccf7c58ad9f3af103db5f.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

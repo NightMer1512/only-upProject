@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://crklswurvg5ff"
+path="res://.godot/imported/block-snow-overhang-narrow.obj-6af8a9c3a6b1b6e5977099c7cc7e9b62.mesh"
+
+[deps]
+
+files=["res://.godot/imported/block-snow-overhang-narrow.obj-6af8a9c3a6b1b6e5977099c7cc7e9b62.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_platformer-kit/Models/OBJ format/block-snow-overhang-narrow.obj"
+dest_files=["res://.godot/imported/block-snow-overhang-narrow.obj-6af8a9c3a6b1b6e5977099c7cc7e9b62.mesh", "res://.godot/imported/block-snow-overhang-narrow.obj-6af8a9c3a6b1b6e5977099c7cc7e9b62.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

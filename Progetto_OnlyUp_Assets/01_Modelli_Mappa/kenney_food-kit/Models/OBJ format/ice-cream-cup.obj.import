@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dqqmw82ey24li"
+path="res://.godot/imported/ice-cream-cup.obj-5ec94cbf7275d8f45c1c4e9c7b59ce9d.mesh"
+
+[deps]
+
+files=["res://.godot/imported/ice-cream-cup.obj-5ec94cbf7275d8f45c1c4e9c7b59ce9d.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_food-kit/Models/OBJ format/ice-cream-cup.obj"
+dest_files=["res://.godot/imported/ice-cream-cup.obj-5ec94cbf7275d8f45c1c4e9c7b59ce9d.mesh", "res://.godot/imported/ice-cream-cup.obj-5ec94cbf7275d8f45c1c4e9c7b59ce9d.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

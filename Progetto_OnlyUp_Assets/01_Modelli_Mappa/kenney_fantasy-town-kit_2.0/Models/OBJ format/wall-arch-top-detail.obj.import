@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dvt54b3g655dw"
+path="res://.godot/imported/wall-arch-top-detail.obj-2cc8a723cbb453c1fca1573f7c680a37.mesh"
+
+[deps]
+
+files=["res://.godot/imported/wall-arch-top-detail.obj-2cc8a723cbb453c1fca1573f7c680a37.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_fantasy-town-kit_2.0/Models/OBJ format/wall-arch-top-detail.obj"
+dest_files=["res://.godot/imported/wall-arch-top-detail.obj-2cc8a723cbb453c1fca1573f7c680a37.mesh", "res://.godot/imported/wall-arch-top-detail.obj-2cc8a723cbb453c1fca1573f7c680a37.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

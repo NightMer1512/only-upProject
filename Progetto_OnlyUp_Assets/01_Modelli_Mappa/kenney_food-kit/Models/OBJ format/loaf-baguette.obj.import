@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dn7c0dsnbm74n"
+path="res://.godot/imported/loaf-baguette.obj-64f46a5ecc8096119000d91abfbf4ad0.mesh"
+
+[deps]
+
+files=["res://.godot/imported/loaf-baguette.obj-64f46a5ecc8096119000d91abfbf4ad0.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_food-kit/Models/OBJ format/loaf-baguette.obj"
+dest_files=["res://.godot/imported/loaf-baguette.obj-64f46a5ecc8096119000d91abfbf4ad0.mesh", "res://.godot/imported/loaf-baguette.obj-64f46a5ecc8096119000d91abfbf4ad0.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

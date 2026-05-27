@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://u5j0tr0fyk1o"
+path="res://.godot/imported/track-striped-narrow-cap-back.obj-7ad58cfe04b4001eea3d257ed850a05e.mesh"
+
+[deps]
+
+files=["res://.godot/imported/track-striped-narrow-cap-back.obj-7ad58cfe04b4001eea3d257ed850a05e.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_toy-car-kit/Models/OBJ format/track-striped-narrow-cap-back.obj"
+dest_files=["res://.godot/imported/track-striped-narrow-cap-back.obj-7ad58cfe04b4001eea3d257ed850a05e.mesh", "res://.godot/imported/track-striped-narrow-cap-back.obj-7ad58cfe04b4001eea3d257ed850a05e.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

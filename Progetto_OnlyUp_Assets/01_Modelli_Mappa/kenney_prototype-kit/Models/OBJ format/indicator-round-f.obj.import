@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cier308sb3td7"
+path="res://.godot/imported/indicator-round-f.obj-ffc548c0d72a81bc55261d4b59a948e4.mesh"
+
+[deps]
+
+files=["res://.godot/imported/indicator-round-f.obj-ffc548c0d72a81bc55261d4b59a948e4.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_prototype-kit/Models/OBJ format/indicator-round-f.obj"
+dest_files=["res://.godot/imported/indicator-round-f.obj-ffc548c0d72a81bc55261d4b59a948e4.mesh", "res://.godot/imported/indicator-round-f.obj-ffc548c0d72a81bc55261d4b59a948e4.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

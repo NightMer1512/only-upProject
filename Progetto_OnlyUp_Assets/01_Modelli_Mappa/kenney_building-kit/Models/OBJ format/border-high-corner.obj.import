@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bfo1r43ftuxkk"
+path="res://.godot/imported/border-high-corner.obj-cfc61dc58f00728d7d081f413fab25fd.mesh"
+
+[deps]
+
+files=["res://.godot/imported/border-high-corner.obj-cfc61dc58f00728d7d081f413fab25fd.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_building-kit/Models/OBJ format/border-high-corner.obj"
+dest_files=["res://.godot/imported/border-high-corner.obj-cfc61dc58f00728d7d081f413fab25fd.mesh", "res://.godot/imported/border-high-corner.obj-cfc61dc58f00728d7d081f413fab25fd.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

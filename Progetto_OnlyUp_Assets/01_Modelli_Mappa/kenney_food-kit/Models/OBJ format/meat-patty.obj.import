@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://coo0dmcbyd6df"
+path="res://.godot/imported/meat-patty.obj-6b7603b0a57d8bf23ec02fa009167a16.mesh"
+
+[deps]
+
+files=["res://.godot/imported/meat-patty.obj-6b7603b0a57d8bf23ec02fa009167a16.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_food-kit/Models/OBJ format/meat-patty.obj"
+dest_files=["res://.godot/imported/meat-patty.obj-6b7603b0a57d8bf23ec02fa009167a16.mesh", "res://.godot/imported/meat-patty.obj-6b7603b0a57d8bf23ec02fa009167a16.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

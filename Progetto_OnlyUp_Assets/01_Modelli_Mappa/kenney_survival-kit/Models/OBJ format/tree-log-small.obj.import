@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://8l0r2m0mebaq"
+path="res://.godot/imported/tree-log-small.obj-f49febc6dd42c79d10d5aa8091124feb.mesh"
+
+[deps]
+
+files=["res://.godot/imported/tree-log-small.obj-f49febc6dd42c79d10d5aa8091124feb.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_survival-kit/Models/OBJ format/tree-log-small.obj"
+dest_files=["res://.godot/imported/tree-log-small.obj-f49febc6dd42c79d10d5aa8091124feb.mesh", "res://.godot/imported/tree-log-small.obj-f49febc6dd42c79d10d5aa8091124feb.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

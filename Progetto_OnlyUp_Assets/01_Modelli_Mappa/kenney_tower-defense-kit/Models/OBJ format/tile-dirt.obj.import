@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bkyr8xbs1mfrh"
+path="res://.godot/imported/tile-dirt.obj-e872ce0a85b2633f68baa2b6e621b0f4.mesh"
+
+[deps]
+
+files=["res://.godot/imported/tile-dirt.obj-e872ce0a85b2633f68baa2b6e621b0f4.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_tower-defense-kit/Models/OBJ format/tile-dirt.obj"
+dest_files=["res://.godot/imported/tile-dirt.obj-e872ce0a85b2633f68baa2b6e621b0f4.mesh", "res://.godot/imported/tile-dirt.obj-e872ce0a85b2633f68baa2b6e621b0f4.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://yrgogjl34bio"
+path="res://.godot/imported/hedge-gate.obj-7e957e96973f5286dc7158f56c2bf17c.mesh"
+
+[deps]
+
+files=["res://.godot/imported/hedge-gate.obj-7e957e96973f5286dc7158f56c2bf17c.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_fantasy-town-kit_2.0/Models/OBJ format/hedge-gate.obj"
+dest_files=["res://.godot/imported/hedge-gate.obj-7e957e96973f5286dc7158f56c2bf17c.mesh", "res://.godot/imported/hedge-gate.obj-7e957e96973f5286dc7158f56c2bf17c.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

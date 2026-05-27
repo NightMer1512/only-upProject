@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://v3bippsqf8og"
+path="res://.godot/imported/door-rotate-square-c.obj-4be0c01aa15c4d4e7dc681e6b023763d.mesh"
+
+[deps]
+
+files=["res://.godot/imported/door-rotate-square-c.obj-4be0c01aa15c4d4e7dc681e6b023763d.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_building-kit/Models/OBJ format/door-rotate-square-c.obj"
+dest_files=["res://.godot/imported/door-rotate-square-c.obj-4be0c01aa15c4d4e7dc681e6b023763d.mesh", "res://.godot/imported/door-rotate-square-c.obj-4be0c01aa15c4d4e7dc681e6b023763d.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

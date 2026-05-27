@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bqbui6avxr3ao"
+path="res://.godot/imported/block-grass-curve.obj-b879a6c0b1dbd8b98ed6a282d2f2c55f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/block-grass-curve.obj-b879a6c0b1dbd8b98ed6a282d2f2c55f.mesh"]
+
+source_file="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_platformer-kit/Models/OBJ format/block-grass-curve.obj"
+dest_files=["res://.godot/imported/block-grass-curve.obj-b879a6c0b1dbd8b98ed6a282d2f2c55f.mesh", "res://.godot/imported/block-grass-curve.obj-b879a6c0b1dbd8b98ed6a282d2f2c55f.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
