@@ -1,17 +1,30 @@
-[gd_scene format=3 uid="uid://bs8kva4yevh"]
+[gd_scene load_steps=4 format=3 uid="uid://bs8kva4yevh"]
 
 [ext_resource type="PackedScene" uid="uid://p4u5t1hd1bj" path="res://player.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://degc6fihidkqx" path="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_castle-kit/Models/GLB format/tree_log_2.tscn" id="3_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://di7rcyxv8adj7" path="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/Mappa.tscn" id="3_h2yge"]
 
-[node name="Main" type="Node3D" unique_id=557617525]
+[node name="Main" type="Node3D"]
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=2007500544]
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -41.34554, 32.78024)
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=365701667]
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
 
-[node name="CharacterBody3D" parent="." unique_id=1413769604 instance=ExtResource("1_ig7tw")]
+[node name="CharacterBody3D" parent="." instance=ExtResource("1_ig7tw")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 
-[node name="Mappa" parent="." unique_id=1026513567 instance=ExtResource("3_h2yge")]
+[node name="Mappa" parent="." instance=ExtResource("3_h2yge")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 0)
+
+[node name="tree-log2" parent="." instance=ExtResource("3_1bvp3")]
+transform = Transform3D(1.5, 0, 0, 0, 1.0606601, -1.0606601, 0, 1.0606601, 1.0606601, 0.22553778, 1.839373, -0.5915184)
+
+[node name="tree-log3" parent="." instance=ExtResource("3_1bvp3")]
+transform = Transform3D(1.5, 0, 0, 0, 1.0606601, -1.0606601, 0, 1.0606601, 1.0606601, 0.8225173, 3.6740947, -0.5915184)
+
+[node name="tree-log4" parent="." instance=ExtResource("3_1bvp3")]
+transform = Transform3D(1.5, 0, 0, 0, 1.0606601, -1.0606601, 0, 1.0606601, 1.0606601, 1.1084127, 5.0803475, -3.0143766)
+
+[node name="tree-log5" parent="." instance=ExtResource("3_1bvp3")]
+transform = Transform3D(-0.16980483, -0.38573304, 1.4395752, 0, 1.4488888, 0.3882286, -1.4903579, 0.043948725, -0.16401887, 2.7189934, 5.901005, -4.4821024)
