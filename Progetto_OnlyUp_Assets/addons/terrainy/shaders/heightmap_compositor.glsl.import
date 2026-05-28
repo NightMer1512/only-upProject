@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://b7avf35rq1lo3"
+path="res://.godot/imported/heightmap_compositor.glsl-f43e74aecbee2dc219afcdb4a430eb4e.res"
+
+[deps]
+
+source_file="res://Progetto_OnlyUp_Assets/addons/terrainy/shaders/heightmap_compositor.glsl"
+dest_files=["res://.godot/imported/heightmap_compositor.glsl-f43e74aecbee2dc219afcdb4a430eb4e.res"]
+
+[params]
+

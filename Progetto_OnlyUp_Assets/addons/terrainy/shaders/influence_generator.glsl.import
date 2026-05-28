@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://5vorc0xw3sfg"
+path="res://.godot/imported/influence_generator.glsl-30764f24111805e31087ef13279c2eb5.res"
+
+[deps]
+
+source_file="res://Progetto_OnlyUp_Assets/addons/terrainy/shaders/influence_generator.glsl"
+dest_files=["res://.godot/imported/influence_generator.glsl-30764f24111805e31087ef13279c2eb5.res"]
+
+[params]
+
