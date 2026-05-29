@@ -1,0 +1,54 @@
+[gd_scene format=4 uid="uid://77yy71vhaqgr"]
+
+[ext_resource type="Texture2D" uid="uid://c1u2helkqn8en" path="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/kenney_building-kit/Models/GLB format/Textures/colormap.png" id="1_bqum5"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_18ne1"]
+resource_name = "colormap"
+cull_mode = 2
+albedo_texture = ExtResource("1_bqum5")
+texture_filter = 2
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_shp0e"]
+_surfaces = [{
+"aabb": AABB(-0.5, 0, -1, 1, 0.1, 2),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAgABAAMAAwABAAAAAgAEAAAAAAAFAAMAAwAGAAIABwAFAAAAAwAFAAcAAAAEAAcABwAGAAMABwAEAAIAAgAGAAcA"),
+"name": "colormap",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAD//wAAAAD/////AAAAAP///////wAA//8AAAAAAAAAAP////8AAAAAAAAAAAAA//8AAP//AAAAAAAA//8AAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_o6jho"]
+resource_name = "floor-half_floor-half"
+_surfaces = [{
+"aabb": AABB(-0.5, 0, -1, 1, 0.1, 2),
+"attribute_data": PackedByteArray("/7cy0/+3MtP/tzLT/7cy0/+XMtP/lzLT/5fL7P+Xy+z/l8vs/5fL7P+Xy+z/l8vs/5cy0/+Xy+z/l8vs/5cy0/+Xy+z/l8vs/5cy0/+XMtP/lzLT/5fL7P+Xy+z/lzLT"),
+"format": 34896613399,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAgADAAAABAAFAAYABgAHAAQACAAJAAoACgALAAgADAANAA4ADgAPAAwAEAARABIAEgATABAAFAAVABYAFgAXABQA"),
+"material": SubResource("StandardMaterial3D_18ne1"),
+"name": "colormap",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAD//wAA////////AAD/////////////AAD/////////////////v/////8AAP+///8AAAAA/7///wAA////vwAAAAD///+///8AAP///7///wAAAAD/vwAAAAAAAP+/AAD//wAA//8AAAAAAAD/////AAAAAP///////wAA//8AAAAA////vwAAAAAAAP+/AAD//wAA/78AAP//////v////////wCA//8AAP//AIAAAAAA//8AgAAA/////wCA/3//v/9//7//f/+//3//v/9/AAD/fwAA/38AAP9/AAAAAP9/AAD/fwAA/38AAP9//3////9/////f////3////9/////f////3////9/////f////3////9/////f///")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_shp0e")
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_2uqry"]
+data = PackedVector3Array(-0.5, 0.099999994, -1, 0.5, 0.099999994, -1, 0.5, 0.099999994, 1, 0.5, 0.099999994, 1, -0.5, 0.099999994, 1, -0.5, 0.099999994, -1, 0.5, 0.099999994, 1, 0.5, 0.099999994, -1, 0.5, 0, -1, 0.5, 0, -1, 0.5, 0, 1, 0.5, 0.099999994, 1, -0.5, 0, 1, 0.5, 0, 1, 0.5, 0, -1, 0.5, 0, -1, -0.5, 0, -1, -0.5, 0, 1, -0.5, 0.099999994, -1, -0.5, 0, -1, 0.5, 0, -1, 0.5, 0, -1, 0.5, 0.099999994, -1, -0.5, 0.099999994, -1, -0.5, 0, 1, -0.5, 0, -1, -0.5, 0.099999994, -1, -0.5, 0.099999994, -1, -0.5, 0.099999994, 1, -0.5, 0, 1, 0.5, 0.099999994, 1, 0.5, 0, 1, -0.5, 0, 1, -0.5, 0, 1, -0.5, 0.099999994, 1, 0.5, 0.099999994, 1)
+
+[node name="floor-half2" type="Node3D" unique_id=1087017495]
+
+[node name="floor-half" type="MeshInstance3D" parent="." unique_id=62309323]
+mesh = SubResource("ArrayMesh_o6jho")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="floor-half" unique_id=1041022161]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="floor-half/StaticBody3D" unique_id=1349324143]
+shape = SubResource("ConcavePolygonShape3D_2uqry")
