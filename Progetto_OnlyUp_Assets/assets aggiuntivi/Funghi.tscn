@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://b15slujgsbdnt"]
+
+[ext_resource type="PackedScene" uid="uid://cdryxmg5u421c" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/pp_fly_agaric_04.tscn" id="1_a21s4"]
+[ext_resource type="PackedScene" uid="uid://mj3vippx8yn0" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/pp_fly_agaric_03.tscn" id="2_rmd8o"]
+[ext_resource type="PackedScene" uid="uid://co754e8ws4xvb" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/pp_fly_agaric_01.tscn" id="3_aauae"]
+[ext_resource type="PackedScene" uid="uid://ijsxk8uaaybf" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/pp_fly_agaric_02.tscn" id="4_555jy"]
+[ext_resource type="PackedScene" uid="uid://b6pwiuvcoxvd8" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/pp_fly_agaric_08.tscn" id="5_es5j8"]
+[ext_resource type="PackedScene" uid="uid://be0ynptg3ojsx" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/pp_fly_agaric_06.tscn" id="6_hevlw"]
+
+[node name="Sketchfab_Scene" type="Node3D" unique_id=976734143]
+
+[node name="Sketchfab_model" type="Node3D" parent="." unique_id=1497840799]
+transform = Transform3D(1, 0, 0, 0, 2.220446e-16, 1, 0, -1, 2.220446e-16, 0, 0, 0)
+
+[node name="c537a8dcac4143eca0e966f6cd9cb134_fbx" type="Node3D" parent="Sketchfab_model" unique_id=1136550565]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)
+
+[node name="RootNode" type="Node3D" parent="Sketchfab_model/c537a8dcac4143eca0e966f6cd9cb134_fbx" unique_id=867969962]
+
+[node name="PP_Fly_Agaric_04" parent="Sketchfab_model/c537a8dcac4143eca0e966f6cd9cb134_fbx/RootNode" unique_id=2138547108 instance=ExtResource("1_a21s4")]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, 48.39828, 29.90738, 0)
+
+[node name="PP_Fly_Agaric_03" parent="Sketchfab_model/c537a8dcac4143eca0e966f6cd9cb134_fbx/RootNode" unique_id=898093262 instance=ExtResource("2_rmd8o")]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, 4.3070154, 12.7684965, -12.804442)
+
+[node name="PP_Fly_Agaric_01" parent="Sketchfab_model/c537a8dcac4143eca0e966f6cd9cb134_fbx/RootNode" unique_id=1122045870 instance=ExtResource("3_aauae")]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, 39.27885, 20.648514, 78.55169)
+
+[node name="PP_Fly_Agaric_02" parent="Sketchfab_model/c537a8dcac4143eca0e966f6cd9cb134_fbx/RootNode" unique_id=1129420642 instance=ExtResource("4_555jy")]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, -27.404308, 16.33865, 18.41623)
+
+[node name="PP_Fly_Agaric_08" parent="Sketchfab_model/c537a8dcac4143eca0e966f6cd9cb134_fbx/RootNode" unique_id=1289300839 instance=ExtResource("5_es5j8")]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, 2.8257773, 18.688622, 40.341587)
+
+[node name="PP_Fly_Agaric_06" parent="Sketchfab_model/c537a8dcac4143eca0e966f6cd9cb134_fbx/RootNode" unique_id=582717182 instance=ExtResource("6_hevlw")]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, 21.908648, 21.879398, -41.917038)
