@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ck2i4a8wpu1vx"
-path="res://.godot/imported/iphone_17_pro_max_cosmic_orange_7.png-2d4c547e0ba3c1e0eea36e9a0fe5565d.ctex"
+path.s3tc="res://.godot/imported/iphone_17_pro_max_cosmic_orange_7.png-2d4c547e0ba3c1e0eea36e9a0fe5565d.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "bbbdc9d69687c0b97f07beecbfb181bf"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://Progetto_OnlyUp_Assets/assets aggiuntivi/iphone_17_pro_max_cosmic_orange_7.png"
-dest_files=["res://.godot/imported/iphone_17_pro_max_cosmic_orange_7.png-2d4c547e0ba3c1e0eea36e9a0fe5565d.ctex"]
+dest_files=["res://.godot/imported/iphone_17_pro_max_cosmic_orange_7.png-2d4c547e0ba3c1e0eea36e9a0fe5565d.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0
@@ -40,4 +41,4 @@ process/normal_map_invert_y=false
 process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
-detect_3d/compress_to=1
+detect_3d/compress_to=0
