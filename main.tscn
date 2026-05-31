@@ -82,6 +82,13 @@
 [ext_resource type="PackedScene" uid="uid://t11yye571smq" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/cooking_knife_chopping_2.tscn" id="80_birbe"]
 [ext_resource type="PackedScene" uid="uid://d17w5cvwu5c1i" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/maki_roe_2.tscn" id="81_4obbf"]
 [ext_resource type="PackedScene" uid="uid://bxj50l2evjavb" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/maki_salmon_2.tscn" id="82_ovcoh"]
+[ext_resource type="PackedScene" uid="uid://c7q4l6t8ff5pv" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/maki_vegetable.tscn" id="83_ovcoh"]
+[ext_resource type="PackedScene" uid="uid://chyek8hsrsuw" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/sushi_egg_2.tscn" id="84_5yh34"]
+[ext_resource type="PackedScene" uid="uid://dwct8kc7veatp" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/sushi_salmon_2.tscn" id="85_pjuso"]
+[ext_resource type="PackedScene" uid="uid://bj5kvn8bt1ec2" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/sushi cart.tscn" id="87_pjuso"]
+[ext_resource type="PackedScene" uid="uid://ca44cjark6w4h" path="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/Other/black bottle.tscn" id="88_23xmf"]
+[ext_resource type="PackedScene" uid="uid://3n3ygisi1cdc" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/Map .tscn" id="89_swlj1"]
+[ext_resource type="PackedScene" uid="uid://dfl6ulha0uxln" path="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/Other/pirate chest.tscn" id="89_yysqy"]
 
 [sub_resource type="PhysicalSkyMaterial" id="PhysicalSkyMaterial_ntx8l"]
 rayleigh_color = Color(0.13725491, 0.44705883, 0.72156864, 1)
@@ -697,10 +704,70 @@ transform = Transform3D(2.5433557, 0.8804568, -9.651763, -4.8683143, 8.744398, -
 [node name="cooking-knife-chopping2" parent="Parkour_3/Knifes" unique_id=1070562909 instance=ExtResource("80_birbe")]
 transform = Transform3D(-5.469331, 5.781778, 6.1121736, 6.474779, 7.547654, -1.3458631, -5.372602, 3.210166, -7.8441825, 4.709406, 247.73499, -34.75448)
 
-[node name="Node3D" type="Node3D" parent="Parkour_3" unique_id=1350767670]
+[node name="Sushi" type="Node3D" parent="Parkour_3" unique_id=1350767670]
 
-[node name="maki-roe2" parent="Parkour_3/Node3D" unique_id=1142846832 instance=ExtResource("81_4obbf")]
+[node name="maki-roe2" parent="Parkour_3/Sushi" unique_id=1142846832 instance=ExtResource("81_4obbf")]
 transform = Transform3D(3.03, 0, 0, 0, 3.03, 0, 0, 0, 3.03, 1.6578279, 250.16428, -35.9241)
 
-[node name="maki-salmon2" parent="Parkour_3/Node3D" unique_id=2102776865 instance=ExtResource("82_ovcoh")]
+[node name="maki-salmon2" parent="Parkour_3/Sushi" unique_id=2102776865 instance=ExtResource("82_ovcoh")]
 transform = Transform3D(2.7329745, 1.3198771, 0, -1.3198771, 2.7329745, 0, 0, 0, 3.035, -0.08444348, 250.5054, -35.999466)
+
+[node name="maki-vegetable" parent="Parkour_3/Sushi" unique_id=1732216745 instance=ExtResource("83_ovcoh")]
+transform = Transform3D(2.4143083, 1.547165, -0.88170016, -1.7807624, 2.0976036, -1.1953846, 0, 1.4853753, 2.606465, -1.6230875, 250.89043, -35.999466)
+
+[node name="sushi-egg2" parent="Parkour_3/Sushi" unique_id=2137993636 instance=ExtResource("84_5yh34")]
+transform = Transform3D(0.45573717, 0.63365644, -1.9387836, -0.14499743, 1.9916272, 0.6168439, 2.0345461, 0, 0.47824746, -3.1741192, 251.26355, -36.32202)
+
+[node name="sushi-salmon2" parent="Parkour_3/Sushi" unique_id=772715012 instance=ExtResource("85_pjuso")]
+transform = Transform3D(-0.29203373, 0.76535267, -1.8683015, 0.94443876, 1.7202603, 0.5570823, 1.7844747, -0.7852009, -0.60058963, -4.7042665, 251.82855, -36.13388)
+
+[node name="sushi-salmon3" parent="Parkour_3/Sushi" unique_id=601283446 instance=ExtResource("85_pjuso")]
+transform = Transform3D(-0.29203373, 0.76535267, -1.8683015, 0.94443876, 1.7202603, 0.5570823, 1.7844747, -0.7852009, -0.60058963, -8.093523, 252.30135, -37.525826)
+
+[node name="sushi-salmon5" parent="Parkour_3/Sushi" unique_id=1400823855 instance=ExtResource("85_pjuso")]
+transform = Transform3D(0.28964785, 1.6002843, -1.2315817, 0.9451732, 0.9920434, 1.5113231, 1.7844747, -0.7852008, -0.6005897, -9.419929, 252.82349, -38.18667)
+
+[node name="sushi-salmon6" parent="Parkour_3/Sushi" unique_id=35425311 instance=ExtResource("85_pjuso")]
+transform = Transform3D(-0.9151331, 1.7333212, -0.56544447, 0.9451732, 0.9920434, 1.5113231, 1.559095, 0.4159901, -1.2481083, -11.268941, 253.2148, -39.16117)
+
+[node name="sushi-salmon7" parent="Parkour_3/Sushi" unique_id=1653938833 instance=ExtResource("85_pjuso")]
+transform = Transform3D(-0.9151331, 1.7333212, -0.56544447, 0.9451732, 0.9920434, 1.5113231, 1.559095, 0.4159901, -1.2481083, -12.87905, 254.03882, -40.9423)
+
+[node name="sushi-salmon4" parent="Parkour_3/Sushi" unique_id=1470992583 instance=ExtResource("85_pjuso")]
+transform = Transform3D(-0.29203373, 0.76535267, -1.8683015, 0.94443876, 1.7202603, 0.5570823, 1.7844747, -0.7852009, -0.60058963, -6.2406855, 252.37776, -37.0021)
+
+[node name="sushi cart" parent="Parkour_3/Sushi" unique_id=1957110198 instance=ExtResource("87_pjuso")]
+transform = Transform3D(0.8397432, 0.54298395, 0, -0.42021888, 0.64988273, -0.6332999, -0.34387162, 0.53180915, 0.7739065, -16.733852, 259.88242, -56.85479)
+
+[node name="sushi cart2" parent="Parkour_3/Sushi" unique_id=2039520452 instance=ExtResource("87_pjuso")]
+transform = Transform3D(0.8397431, 0.5429839, 0, -0.5429839, 0.8397431, 0, 0, 0, 1, -16.733852, 255.63425, -43.23463)
+
+[node name="sushi cart3" parent="Parkour_3/Sushi" unique_id=1009877772 instance=ExtResource("87_pjuso")]
+transform = Transform3D(-0.72775215, 0.5880482, 0.3529535, 0.6748672, 0.52230996, 0.5212937, 0.122194916, 0.6175693, -0.7769666, -16.733852, 265.0299, -64.416626)
+
+[node name="sushi cart4" parent="Parkour_3/Sushi" unique_id=1870182230 instance=ExtResource("87_pjuso")]
+transform = Transform3D(0.7149367, -0.6991894, 0, 0.6991894, 0.7149367, 0, 0, 0, 1, -16.733852, 256.78558, -49.64759)
+
+[node name="Bottles" type="Node3D" parent="Parkour_3" unique_id=20485075]
+
+[node name="Black bottle" parent="Parkour_3/Bottles" unique_id=146195004 instance=ExtResource("88_23xmf")]
+transform = Transform3D(-0.5172702, 0, -0.55680496, -0.32983947, -0.61230147, 0.30641994, -0.44859517, 0.45020795, 0.41674364, -17.221478, 271.00006, -69.29768)
+
+[node name="Pirates maps" type="Node3D" parent="Parkour_3" unique_id=702600387]
+
+[node name="Pirates map" parent="Parkour_3/Pirates maps" unique_id=1398530258 instance=ExtResource("89_swlj1")]
+transform = Transform3D(1, 0, 0, 0, 0.85847694, -0.5128522, 0, 0.5128522, 0.85847694, -17.006699, 271.30234, -71.538155)
+
+[node name="Pirates map2" parent="Parkour_3/Pirates maps" unique_id=1340021969 instance=ExtResource("89_swlj1")]
+transform = Transform3D(1, 0, 0, 0, 0.85847694, -0.5128522, 0, 0.5128522, 0.85847694, -17.006699, 272.3729, -74.060814)
+
+[node name="Pirates map3" parent="Parkour_3/Pirates maps" unique_id=1640336281 instance=ExtResource("89_swlj1")]
+transform = Transform3D(1, 0, 0, 0, 0.85847694, -0.5128522, 0, 0.5128522, 0.85847694, -17.006699, 273.38846, -76.568344)
+
+[node name="Pirates map4" parent="Parkour_3/Pirates maps" unique_id=1962556589 instance=ExtResource("89_swlj1")]
+transform = Transform3D(1, 0, 0, 0, 0.85847694, -0.5128522, 0, 0.5128522, 0.85847694, -17.006699, 274.3811, -79.00099)
+
+[node name="Pirate chests" type="Node3D" parent="Parkour_3" unique_id=419352286]
+
+[node name="pirate chest" parent="Parkour_3/Pirate chests" unique_id=802680931 instance=ExtResource("89_yysqy")]
+transform = Transform3D(0.00847855, 0.0019288, -0.0122226775, -0.004155192, 0.01440008, -0.00060994294, 0.011655407, 0.0037306012, 0.008673758, -17.442968, 273.5956, -79.86653)
