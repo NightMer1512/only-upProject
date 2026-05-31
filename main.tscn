@@ -65,6 +65,23 @@
 [ext_resource type="PackedScene" uid="uid://bm1qk2e83fmhd" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/onion_half_2.tscn" id="63_ntx8l"]
 [ext_resource type="PackedScene" uid="uid://d3t85g1xabjhe" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/cheese_slicer_2.tscn" id="64_ntx8l"]
 [ext_resource type="PackedScene" uid="uid://byxt06g8gkaic" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/cake_slicer_2.tscn" id="65_uatky"]
+[ext_resource type="PackedScene" uid="uid://cvr1ki4ii7jux" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/carton.tscn" id="66_rqtf5"]
+[ext_resource type="PackedScene" uid="uid://ba1l0y1txuvhl" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/carton_small.tscn" id="67_1vm84"]
+[ext_resource type="PackedScene" uid="uid://6hc41xxe86ni" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/bowl_cereal.tscn" id="68_0dhbp"]
+[ext_resource type="PackedScene" uid="uid://dxon0h52rfdm" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/can.tscn" id="69_jx0wj"]
+[ext_resource type="PackedScene" uid="uid://ckhfl7jtnaxly" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/can_open.tscn" id="70_kkkcx"]
+[ext_resource type="PackedScene" uid="uid://ck1545euybvo3" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/can_small.tscn" id="71_34ol3"]
+[ext_resource type="PackedScene" uid="uid://brctxxbcv7m0q" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/chocolate.tscn" id="72_jx0wj"]
+[ext_resource type="PackedScene" uid="uid://bigsx5ps6p7xb" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/ginger_bread_2.tscn" id="73_c2n8d"]
+[ext_resource type="PackedScene" uid="uid://dxwjg0615m3ax" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/bread_2.tscn" id="74_wy5fy"]
+[ext_resource type="PackedScene" uid="uid://rpyvxd7cse4u" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/loaf.tscn" id="75_gx4rg"]
+[ext_resource type="PackedScene" uid="uid://dmkparnpd0o06" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/loaf_round.tscn" id="76_gx4rg"]
+[ext_resource type="PackedScene" uid="uid://bhn2hv6h4tmgt" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/loaf_baguette.tscn" id="77_5dllo"]
+[ext_resource type="PackedScene" uid="uid://vwf1bchqlm6o" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/Big Bread.tscn" id="78_5dllo"]
+[ext_resource type="PackedScene" uid="uid://dvtrbkqafrf3s" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/cooking_knife_2.tscn" id="79_phcyf"]
+[ext_resource type="PackedScene" uid="uid://t11yye571smq" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/cooking_knife_chopping_2.tscn" id="80_birbe"]
+[ext_resource type="PackedScene" uid="uid://d17w5cvwu5c1i" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/maki_roe_2.tscn" id="81_4obbf"]
+[ext_resource type="PackedScene" uid="uid://bxj50l2evjavb" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/maki_salmon_2.tscn" id="82_ovcoh"]
 
 [sub_resource type="PhysicalSkyMaterial" id="PhysicalSkyMaterial_ntx8l"]
 rayleigh_color = Color(0.13725491, 0.44705883, 0.72156864, 1)
@@ -576,3 +593,114 @@ transform = Transform3D(11.5563545, 9.698306, -13.129871, -12.85682, 15.319991, 
 
 [node name="cake-slicer2" parent="Parkour_3/Tools-cucina" unique_id=1634613591 instance=ExtResource("65_uatky")]
 transform = Transform3D(-0.9109527, -2.1781998, -9.717283, -7.8307066, 6.185024, -0.65232325, 6.1522512, 7.549895, -2.2691104, -42.64009, 231.02687, -19.232603)
+
+[node name="Cartons" type="Node3D" parent="Parkour_3" unique_id=866542096]
+
+[node name="carton" parent="Parkour_3/Cartons" unique_id=635829312 instance=ExtResource("66_rqtf5")]
+transform = Transform3D(0.13526893, 0.39073724, -0.91050917, 0.11267546, 0.9069274, 0.4059397, 0.98438126, -0.15750295, 0.07865244, -41.109734, 233.82011, -21.879004)
+
+[node name="carton2" parent="Parkour_3/Cartons" unique_id=1645527355 instance=ExtResource("66_rqtf5")]
+transform = Transform3D(0.13526893, 0.39073724, -0.91050917, 0.11267546, 0.9069274, 0.4059397, 0.98438126, -0.15750295, 0.07865244, -37.78427, 234.4142, -21.879004)
+
+[node name="carton-small" parent="Parkour_3/Cartons" unique_id=1321421267 instance=ExtResource("67_1vm84")]
+transform = Transform3D(1, 0, 0, 0, 0.86612135, 0.49983373, 0, -0.49983373, 0.86612135, -39.385647, 234.33647, -21.879004)
+
+[node name="carton-small2" parent="Parkour_3/Cartons" unique_id=1960721742 instance=ExtResource("67_1vm84")]
+transform = Transform3D(0.9116258, 0.35599425, 0.20544226, -0.2254142, 0.8509855, -0.47435492, -0.34369603, 0.3861246, 0.8560265, -36.02928, 235.19531, -21.879004)
+
+[node name="Bowl" type="Node3D" parent="Parkour_3" unique_id=1621518413]
+
+[node name="bowl-cereal" parent="Parkour_3/Bowl" unique_id=155693123 instance=ExtResource("68_0dhbp")]
+transform = Transform3D(-2.023106, 0, -6.7012715, 0, 7, 0, 6.7012715, 0, -2.023106, -32.012047, 233.85901, -21.879004)
+
+[node name="Can" type="Node3D" parent="Parkour_3" unique_id=1209444776]
+
+[node name="can" parent="Parkour_3/Can" unique_id=2128037315 instance=ExtResource("69_jx0wj")]
+transform = Transform3D(1, 0, 0, 0, 0.9786563, 0.20550393, 0, -0.20550393, 0.9786563, -28.826914, 236.59586, -21.879004)
+
+[node name="can2" parent="Parkour_3/Can" unique_id=1017579843 instance=ExtResource("69_jx0wj")]
+transform = Transform3D(1, 0, 0, 0, 0.9786563, 0.20550393, 0, -0.20550393, 0.9786563, -23.344727, 237.13908, -20.389042)
+
+[node name="can-open" parent="Parkour_3/Can" unique_id=840692067 instance=ExtResource("70_kkkcx")]
+transform = Transform3D(0.88294756, 0.23189166, 0.40820315, 0, 0.8694949, -0.49394187, -0.46947157, 0.43612477, 0.76771843, -26.70612, 236.92433, -21.879004)
+
+[node name="can-open2" parent="Parkour_3/Can" unique_id=288542436 instance=ExtResource("70_kkkcx")]
+transform = Transform3D(0.88294756, 0.23189166, 0.40820315, 0, 0.8694949, -0.49394187, -0.46947157, 0.43612477, 0.76771843, -21.943243, 236.92433, -21.879004)
+
+[node name="can-small" parent="Parkour_3/Can" unique_id=1165388868 instance=ExtResource("71_34ol3")]
+transform = Transform3D(0.89493436, -0.4461978, 0, 0.38796672, 0.77814084, -0.49394187, 0.22039577, 0.44204554, 0.8694949, -24.981783, 237.34018, -20.611298)
+
+[node name="can-small2" parent="Parkour_3/Can" unique_id=82373543 instance=ExtResource("71_34ol3")]
+transform = Transform3D(0.89493436, -0.4461978, 0, 0.38796672, 0.77814084, -0.49394187, 0.22039577, 0.44204554, 0.8694949, -19.836803, 237.34018, -20.611298)
+
+[node name="Chocolate Bars" type="Node3D" parent="Parkour_3" unique_id=1818195099]
+
+[node name="chocolate bars" parent="Parkour_3/Chocolate Bars" unique_id=1995319371 instance=ExtResource("72_jx0wj")]
+transform = Transform3D(0.1378187, -0.22933723, -0.4223866, 0, 0.43940854, -0.23857939, 0.48063084, 0.0657614, 0.12111742, -14.546966, 237.91824, -21.316986)
+
+[node name="Breads" type="Node3D" parent="Parkour_3" unique_id=1299760351]
+
+[node name="ginger-bread2" parent="Parkour_3/Breads" unique_id=1988667018 instance=ExtResource("73_c2n8d")]
+transform = Transform3D(-1.177381, -0.22499311, -0.05614074, -0.23178817, 1.1505196, 0.2501575, 0.0069227596, 0.25628623, -1.1722924, -7.3332872, 242.42755, -23.246805)
+
+[node name="ginger-bread3" parent="Parkour_3/Breads" unique_id=208971313 instance=ExtResource("73_c2n8d")]
+transform = Transform3D(-1.1909043, -0.14244242, -0.038173288, -0.14730623, 1.1636269, 0.25352192, 0.006922659, 0.25628623, -1.1722925, -6.0911694, 242.55675, -23.246805)
+
+[node name="ginger-bread4" parent="Parkour_3/Breads" unique_id=147953513 instance=ExtResource("73_c2n8d")]
+transform = Transform3D(-0.98628527, -0.6722355, 0.12385816, -0.67843556, 0.98925114, -0.033274684, -0.08346533, -0.097373486, -1.193127, 4.4417005, 242.55675, -23.246805)
+
+[node name="ginger-bread5" parent="Parkour_3/Breads" unique_id=326074526 instance=ExtResource("73_c2n8d")]
+transform = Transform3D(-0.98628527, -0.6722355, 0.12385816, -0.67843556, 0.98925114, -0.033274684, -0.08346533, -0.097373486, -1.193127, 6.080918, 243.04611, -23.246805)
+
+[node name="Parkour sinistra" type="Node3D" parent="Parkour_3/Breads" unique_id=662026773]
+
+[node name="bread2" parent="Parkour_3/Breads/Parkour sinistra" unique_id=1947942881 instance=ExtResource("74_wy5fy")]
+transform = Transform3D(0.67886484, 0, 0.73426324, 0.35227317, 0.8773975, -0.325695, -0.64424074, 0.47976413, 0.5956343, -5.2147274, 242.60915, -24.69641)
+
+[node name="bread3" parent="Parkour_3/Breads/Parkour sinistra" unique_id=1426244963 instance=ExtResource("74_wy5fy")]
+transform = Transform3D(0.7072978, -0.26571918, -0.6550747, 0.29122669, 0.9539035, -0.072490074, 0.64414024, -0.13950324, 0.75207835, 3.4238262, 242.71991, -25.229038)
+
+[node name="bread4" parent="Parkour_3/Breads/Parkour sinistra" unique_id=724898229 instance=ExtResource("74_wy5fy")]
+transform = Transform3D(0.9844671, -0.11353537, -0.13391855, 0.12453665, 0.9892359, 0.07683042, 0.12375417, -0.09231481, 0.9880094, -0.9318346, 242.71991, -25.59591)
+
+[node name="loaf" parent="Parkour_3/Breads/Parkour sinistra" unique_id=769932058 instance=ExtResource("75_gx4rg")]
+transform = Transform3D(1, 0, 0, 0, 0.85837847, 0.513017, 0, -0.513017, 0.85837847, -3.3045135, 242.64188, -25.5662)
+
+[node name="loaf2" parent="Parkour_3/Breads/Parkour sinistra" unique_id=1076554525 instance=ExtResource("75_gx4rg")]
+transform = Transform3D(1, 0, 0, 0, 0.85837847, 0.513017, 0, -0.513017, 0.85837847, 1.1563393, 242.64188, -25.5662)
+
+[node name="Parkour destra" type="Node3D" parent="Parkour_3/Breads" unique_id=136599084]
+
+[node name="loaf-round" parent="Parkour_3/Breads/Parkour destra" unique_id=102235440 instance=ExtResource("76_gx4rg")]
+transform = Transform3D(0.73687994, -0.22499622, -0.637483, 0.5600511, 0.7313125, 0.389262, 0.37861678, -0.6438624, 0.6648989, -5.2147274, 242.60568, -21.553864)
+
+[node name="loaf-round3" parent="Parkour_3/Breads/Parkour destra" unique_id=691046540 instance=ExtResource("76_gx4rg")]
+transform = Transform3D(0.6735181, -0.25719437, 0.6929823, 0.28249273, 0.9559096, 0.080219634, -0.68306035, 0.14173307, 0.7164779, 3.2608612, 242.60568, -21.553864)
+
+[node name="loaf-round2" parent="Parkour_3/Breads/Parkour destra" unique_id=1053890228 instance=ExtResource("76_gx4rg")]
+transform = Transform3D(0.8280772, -0.5083976, -0.23626263, 0.5418043, 0.8340043, 0.10433316, 0.14400133, -0.21440406, 0.9660717, -0.66771173, 242.60568, -20.865507)
+
+[node name="loaf-baguette" parent="Parkour_3/Breads/Parkour destra" unique_id=811319812 instance=ExtResource("77_5dllo")]
+transform = Transform3D(1, 0, 0, 0, 0.8694949, 0.49394187, 0, -0.49394187, 0.8694949, -3.184855, 242.60915, -20.630959)
+
+[node name="loaf-baguette2" parent="Parkour_3/Breads/Parkour destra" unique_id=428689234 instance=ExtResource("77_5dllo")]
+transform = Transform3D(1, 0, 0, 0, 0.8694949, 0.49394187, 0, -0.49394187, 0.8694949, 1.3843398, 242.60915, -20.630959)
+
+[node name="Big Breads" parent="Parkour_3/Breads" unique_id=2066435269 instance=ExtResource("78_5dllo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.2115345, 242.86652, -24.134724)
+
+[node name="Knifes" type="Node3D" parent="Parkour_3" unique_id=1573574885]
+
+[node name="cooking-knife2" parent="Parkour_3/Knifes" unique_id=1332369996 instance=ExtResource("79_phcyf")]
+transform = Transform3D(2.5433557, 0.8804568, -9.651763, -4.8683143, 8.744398, -0.4851757, 8.380409, 4.8125544, 2.647352, 9.413297, 244.78255, -29.747185)
+
+[node name="cooking-knife-chopping2" parent="Parkour_3/Knifes" unique_id=1070562909 instance=ExtResource("80_birbe")]
+transform = Transform3D(-5.469331, 5.781778, 6.1121736, 6.474779, 7.547654, -1.3458631, -5.372602, 3.210166, -7.8441825, 4.709406, 247.73499, -34.75448)
+
+[node name="Node3D" type="Node3D" parent="Parkour_3" unique_id=1350767670]
+
+[node name="maki-roe2" parent="Parkour_3/Node3D" unique_id=1142846832 instance=ExtResource("81_4obbf")]
+transform = Transform3D(3.03, 0, 0, 0, 3.03, 0, 0, 0, 3.03, 1.6578279, 250.16428, -35.9241)
+
+[node name="maki-salmon2" parent="Parkour_3/Node3D" unique_id=2102776865 instance=ExtResource("82_ovcoh")]
+transform = Transform3D(2.7329745, 1.3198771, 0, -1.3198771, 2.7329745, 0, 0, 0, 3.035, -0.04473117, 250.5054, -35.999466)
