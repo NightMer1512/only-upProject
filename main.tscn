@@ -89,6 +89,9 @@
 [ext_resource type="PackedScene" uid="uid://ca44cjark6w4h" path="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/Other/black bottle.tscn" id="88_23xmf"]
 [ext_resource type="PackedScene" uid="uid://3n3ygisi1cdc" path="res://Progetto_OnlyUp_Assets/assets aggiuntivi/Map .tscn" id="89_swlj1"]
 [ext_resource type="PackedScene" uid="uid://dfl6ulha0uxln" path="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/Other/pirate chest.tscn" id="89_yysqy"]
+[ext_resource type="PackedScene" uid="uid://dhehuahnv6185" path="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/Other/pirate sword.tscn" id="90_yysqy"]
+[ext_resource type="PackedScene" uid="uid://cxe6tgi2fdynl" path="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/Other/compass.tscn" id="91_n5t1e"]
+[ext_resource type="PackedScene" uid="uid://sk6lnfwujv5g" path="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/Other/skull.tscn" id="92_53bls"]
 
 [sub_resource type="PhysicalSkyMaterial" id="PhysicalSkyMaterial_ntx8l"]
 rayleigh_color = Color(0.13725491, 0.44705883, 0.72156864, 1)
@@ -103,16 +106,15 @@ sky_material = SubResource("PhysicalSkyMaterial_ntx8l")
 background_mode = 2
 sky = SubResource("Sky_uatky")
 ambient_light_source = 3
-ambient_light_energy = 0.3
-tonemap_exposure = 0.8
+ambient_light_color = Color(0, 0.45490196, 1, 1)
+tonemap_exposure = 1.5
 glow_enabled = true
-glow_intensity = 0.2
 
 [node name="Main" type="Node3D" unique_id=1983697628]
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=327022335]
 transform = Transform3D(0.70710677, -0.49999997, 0.49999997, 0, 0.70710677, 0.70710677, -0.70710677, -0.49999997, 0.49999997, 0, -41.34554, 32.78024)
-light_energy = 1.2
+light_energy = 1.5
 shadow_enabled = true
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1624528819]
@@ -131,7 +133,7 @@ transform = Transform3D(-0.044445977, 0, 0.00703955, 0, 0.045, 0, -0.00703955, 0
 transform = Transform3D(0.085, 0, 0, 0, 0.085, 0, 0, 0, 0.085, -0.0004310608, 197.36914, -0.019845009)
 
 [node name="Island_3" parent="." unique_id=831047038 instance=ExtResource("5_e71vb")]
-transform = Transform3D(7.6644745, 0.040377907, -2.292203, -0.022133704, 7.9996896, 0.06690811, 2.2924516, -0.05776003, 7.664289, -41.42196, 411.15045, -0.042871475)
+transform = Transform3D(5.815421, 0.030636687, -1.7392092, -0.01679395, 6.0697646, 0.050766516, 1.7393979, -0.04382544, 5.81528, -17.261265, 303.04495, -103.00957)
 
 [node name="Parkour_1" type="Node3D" parent="." unique_id=1184232531]
 
@@ -771,3 +773,27 @@ transform = Transform3D(1, 0, 0, 0, 0.85847694, -0.5128522, 0, 0.5128522, 0.8584
 
 [node name="pirate chest" parent="Parkour_3/Pirate chests" unique_id=802680931 instance=ExtResource("89_yysqy")]
 transform = Transform3D(0.00847855, 0.0019288, -0.0122226775, -0.004155192, 0.01440008, -0.00060994294, 0.011655407, 0.0037306012, 0.008673758, -17.442968, 273.5956, -79.86653)
+
+[node name="Pirate swords" type="Node3D" parent="Parkour_3" unique_id=1875808895]
+
+[node name="pirate sword" parent="Parkour_3/Pirate swords" unique_id=1992810228 instance=ExtResource("90_yysqy")]
+transform = Transform3D(6.934912, 2.89236, -6.696676, -8.077855e-07, -9.239988, -3.9908428, -7.2946014, 2.7497418, -6.366469, -22.071295, 281.10043, -81.281494)
+
+[node name="pirate sword2" parent="Parkour_3/Pirate swords" unique_id=386379344 instance=ExtResource("90_yysqy")]
+transform = Transform3D(-9.77623, -1.5730325, -1.8042048, -0.33086526, 8.4016695, -5.5323386, 2.3706794, -5.3143024, -8.212328, -25.484333, 290.55457, -85.5983)
+
+[node name="Compass" type="Node3D" parent="Parkour_3" unique_id=1375124353]
+
+[node name="compass" parent="Parkour_3/Compass" unique_id=2072847322 instance=ExtResource("91_n5t1e")]
+transform = Transform3D(30.93, 0, 0, 0, 30.93, 0, 0, 0, 30.93, -27.533838, 294.59973, -91.599106)
+
+[node name="compass2" parent="Parkour_3/Compass" unique_id=1364796625 instance=ExtResource("91_n5t1e")]
+transform = Transform3D(30.93, 0, 0, 0, 30.93, 0, 0, 0, 30.93, -27.533838, 297.59973, -96.599106)
+
+[node name="compass3" parent="Parkour_3/Compass" unique_id=365605151 instance=ExtResource("91_n5t1e")]
+transform = Transform3D(1.534109, 0, 30.89193, 0, 30.929998, 0, -30.89193, 0, 1.534109, -31.197145, 300.0123, -100.74767)
+
+[node name="Skulls" type="Node3D" parent="Parkour_3" unique_id=2130381746]
+
+[node name="skull" parent="Parkour_3/Skulls" unique_id=2119473716 instance=ExtResource("92_53bls")]
+transform = Transform3D(-0.11756772, 7.608536, 2.8050773, -0.31861272, -2.8075404, 7.60186, 8.102885, 0, 0.33961195, -38.544773, 303.04495, -103.123665)

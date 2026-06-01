@@ -1,9 +1,14 @@
 extends CharacterBody3D
 
-@export var speed := 7.5
+@export var speed := 8.0
 @export var jump_velocity := 5.0
 @export var mouse_sensitivity := 0.003
-@export var move_anim := "Running/Take 001"
+
+@export var move_anim := "Run"
+@export var idle_anim := "Idle"
+@export var hang_anim := "Idle"
+@export var climb_anim := "Jump_Start"
+@export var fall_anim := "Fall"
 
 var gravity: float = ProjectSettings.get_setting("physics/3d/default_gravity")
 var spawn_position: Vector3
@@ -12,13 +17,14 @@ var is_hanging := false
 var is_climbing := false
 
 @onready var spring_arm = $SpringArm3D
-@onready var anim = $UAL2_Standard/AnimationPlayer
+@onready var anim = $Human_Player_Animations/AnimationPlayer
 @onready var ledge_ray = $LedgeRay
 
 func _ready():
 	spawn_position = global_position
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
-	anim.play("Idle_No")
+	anim.speed_scale = 1.0
+	play_anim_safe(idle_anim)
 
 func _unhandled_input(event):
 	if event is InputEventMouseMotion:
@@ -28,6 +34,10 @@ func _unhandled_input(event):
 		spring_arm.rotation.x = camera_rotation
 
 func play_anim_safe(name: String) -> void:
+	if anim == null:
+		print("ERRORE: AnimationPlayer non trovato")
+		return
+
 	if anim.has_animation(name):
 		if anim.current_animation != name:
 			anim.play(name)
@@ -42,19 +52,25 @@ func _physics_process(delta):
 
 	if is_hanging:
 		velocity = Vector3.ZERO
-
-		play_anim_safe("Idle_Rail")
+		anim.speed_scale = 1.0
+		play_anim_safe(hang_anim)
 
 		if Input.is_action_just_pressed("jump"):
 			is_hanging = false
 			is_climbing = true
-			play_anim_safe("ClimbUp_1m_RM")
-			await get_tree().create_timer(0.8).timeout
+
+			anim.speed_scale = 1.0
+			play_anim_safe(climb_anim)
+
+			await get_tree().create_timer(0.45).timeout
+
 			global_position.y += 1.2
 			global_position += -transform.basis.z * 0.8
+
 			velocity = Vector3.ZERO
 			is_climbing = false
-			play_anim_safe("Idle_No")
+			anim.speed_scale = 1.0
+			play_anim_safe(idle_anim)
 
 		move_and_slide()
 		return
@@ -65,12 +81,14 @@ func _physics_process(delta):
 	if not is_on_floor() and velocity.y < 0 and ledge_ray.is_colliding():
 		is_hanging = true
 		velocity = Vector3.ZERO
-		play_anim_safe("Idle_Rail")
+		anim.speed_scale = 1.0
+		play_anim_safe(hang_anim)
 		return
 
 	if Input.is_action_just_pressed("jump") and is_on_floor():
 		velocity.y = jump_velocity
-		play_anim_safe("NinjaJump_Start")
+		anim.speed_scale = 1.0
+		play_anim_safe("Jump_Start")
 
 	var input_dir = Input.get_vector(
 		"move_left",
@@ -89,21 +107,30 @@ func _physics_process(delta):
 		velocity.z = direction.z * speed
 
 		if is_on_floor():
+			anim.speed_scale = 1.15
 			play_anim_safe(move_anim)
 	else:
 		velocity.x = move_toward(velocity.x, 0, speed)
 		velocity.z = move_toward(velocity.z, 0, speed)
 
 		if is_on_floor():
-			play_anim_safe("Idle_No")
+			anim.speed_scale = 1.0
+			play_anim_safe(idle_anim)
 
 	if not is_on_floor():
-		play_anim_safe("NinjaJump_Idle")
+		anim.speed_scale = 1.0
+
+		if velocity.y < 0:
+			play_anim_safe(fall_anim)
+		else:
+			play_anim_safe("Jump")
 
 	if global_position.y < -10:
 		global_position = spawn_position
 		velocity = Vector3.ZERO
 		is_hanging = false
 		is_climbing = false
+		anim.speed_scale = 1.0
+		play_anim_safe(idle_anim)
 
 	move_and_slide()

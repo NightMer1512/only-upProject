@@ -1,0 +1,161 @@
+[gd_scene format=4 uid="uid://imc3jkwbor5u"]
+
+[ext_resource type="Texture2D" uid="uid://brkx6lo4ytvc7" path="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/Other/minecraft_pirate_hat_0.png" id="1_ebku2"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_shlcl"]
+resource_name = "material_0"
+transparency = 2
+alpha_scissor_threshold = 0.05
+alpha_antialiasing_mode = 0
+albedo_texture = ExtResource("1_ebku2")
+texture_filter = 0
+texture_repeat = false
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_ag76k"]
+_surfaces = [{
+"aabb": AABB(0.25, -1, -0.3125, 0.625, 0.375, 0.625),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAwAAAAIAAgABAAQABQAAAAMABQABAAAAAwACAAYABgAFAAMABgACAAQABwABAAUABwAFAAYAAQAHAAQABAAHAAYA"),
+"name": "material_0",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAAAAAAAAAAAAAAA//8AAAAA//8AAAAA/////wAAAAAAAP////8AAP//AAAAAAAA////////AAD//wAA//8AAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_dn74l"]
+resource_name = "Sketchfab_Scene_Object_0"
+_surfaces = [{
+"aabb": AABB(0.25, -1, -0.3125, 0.625, 0.375, 0.625),
+"attribute_data": PackedByteArray("/yf/vwAA/7//J//XAAD/1/93/7//T/+//3f/1/9P/9f/T////3f///9P/9f/d//X/yf///9P////J//X/0//1/9P/7//J/+//0//1/8n/9f/n/+//3f/v/+f/9f/d//X"),
+"format": 34896613399,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAgABAAMABAAFAAYABgAFAAcACAAJAAoACgAJAAsADAANAA4ADgANAA8AEAARABIAEgARABMAFAAVABYAFgAVABcA"),
+"material": SubResource("StandardMaterial3D_shlcl"),
+"name": "material_0",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAAAAAAA/z8AAAAA////PwAA//8AAP8/AAD//////z///wAA////P///AAAAAP8//////////z//////AAD/P///AAD//wAAAAAAAP//AAD//wAAAAAAAAAAAAAAAAAA/////wAAAAAAAP//AAAAAP///////wAAAAD/////AAD//wAAAAD+fwAAAAAAAP5//////wAA/n8AAP//AAD+fwAAAAD//wAA//8AAP//AAAAAP////8AAP///////wAA/38AAP9/AAD/fwAA/38AAP9/////f////3////9/////f/+//3//v/9//7//f/+//3//P/9//z//f/8//3//P/9/////f////3////9/////f////3////9/////f///")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_ag76k")
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_q4qpl"]
+data = PackedVector3Array(0.25, -1, -0.3125, 0.25, -1, 0.3125, 0.25, -0.625, -0.3125, 0.25, -0.625, -0.3125, 0.25, -1, 0.3125, 0.25, -0.625, 0.3125, 0.875, -1, 0.3125, 0.875, -1, -0.3125, 0.875, -0.625, 0.3125, 0.875, -0.625, 0.3125, 0.875, -1, -0.3125, 0.875, -0.625, -0.3125, 0.875, -1, 0.3125, 0.25, -1, 0.3125, 0.875, -1, -0.3125, 0.875, -1, -0.3125, 0.25, -1, 0.3125, 0.25, -1, -0.3125, 0.875, -0.625, -0.3125, 0.25, -0.625, -0.3125, 0.875, -0.625, 0.3125, 0.875, -0.625, 0.3125, 0.25, -0.625, -0.3125, 0.25, -0.625, 0.3125, 0.875, -1, -0.3125, 0.25, -1, -0.3125, 0.875, -0.625, -0.3125, 0.875, -0.625, -0.3125, 0.25, -1, -0.3125, 0.25, -0.625, -0.3125, 0.25, -1, 0.3125, 0.875, -1, 0.3125, 0.25, -0.625, 0.3125, 0.25, -0.625, 0.3125, 0.875, -1, 0.3125, 0.875, -0.625, 0.3125)
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_fveq7"]
+_surfaces = [{
+"aabb": AABB(0.1875, 0, 0.1875, 0.625, 0.375, 0.625),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAwAAAAIAAgABAAQABQAAAAMABQABAAAAAwACAAYABgAFAAMABgACAAQABwABAAUABwAFAAYAAQAHAAQABAAHAAYA"),
+"name": "material_0",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("////////AAD/////AAAAAP//AAD//wAAAAAAAP//AAD//wAAAAAAAAAA/////wAAAAAAAAAAAAAAAP//AAAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_ap112"]
+resource_name = "Sketchfab_Scene_Object_1"
+_surfaces = [{
+"aabb": AABB(0.1875, 0, 0.1875, 0.625, 0.375, 0.625),
+"attribute_data": PackedByteArray("AAD/1/8n/9cAAP+//yf/v/9P/9f/d//X/0//v/93/7//J////0////8n/9f/T//X/0////93////T//X/3f/1/93/9f/n//X/3f/v/+f/7//J//X/0//1/8n/7//T/+/"),
+"format": 34896613399,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAgABAAMABAAFAAYABgAFAAcACAAJAAoACgAJAAsADAANAA4ADgANAA8AEAARABIAEgARABMAFAAVABYAFgAVABcA"),
+"material": SubResource("StandardMaterial3D_shlcl"),
+"name": "material_0",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("/////////z//////AAD/P///AAD///8///8AAAAA/z8AAP//AAD/PwAA//////8/AAAAAAAA/z8AAAAA////PwAA//8AAP8//////wAA/z8AAP//////P/////////8/AAAAAP///z///wAA////PwAAAAAAAP8///8AAAAA/z8AAP/////+f/////////5/AAAAAP///n///wAA///+f/////8AAAAAAAD//wAAAAD//wAAAAAAAAAAAAAAAAAA/38AAP9/AAD/fwAA/38AAP9/////f////3////9///////9/////f////3////9/AAD/fwAA/38AAP9/AAD/f/9/////f////3////9/////f////3////9/////f///")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_fveq7")
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_o58hd"]
+data = PackedVector3Array(0.8125, 0.375, 0.8125, 0.8125, 0.375, 0.1875, 0.8125, 0, 0.8125, 0.8125, 0, 0.8125, 0.8125, 0.375, 0.1875, 0.8125, 0, 0.1875, 0.1875, 0.375, 0.1875, 0.1875, 0.375, 0.8125, 0.1875, 0, 0.1875, 0.1875, 0, 0.1875, 0.1875, 0.375, 0.8125, 0.1875, 0, 0.8125, 0.1875, 0.375, 0.1875, 0.8125, 0.375, 0.1875, 0.1875, 0.375, 0.8125, 0.1875, 0.375, 0.8125, 0.8125, 0.375, 0.1875, 0.8125, 0.375, 0.8125, 0.1875, 0, 0.8125, 0.8125, 0, 0.8125, 0.1875, 0, 0.1875, 0.1875, 0, 0.1875, 0.8125, 0, 0.8125, 0.8125, 0, 0.1875, 0.1875, 0.375, 0.8125, 0.8125, 0.375, 0.8125, 0.1875, 0, 0.8125, 0.1875, 0, 0.8125, 0.8125, 0.375, 0.8125, 0.8125, 0, 0.8125, 0.8125, 0.375, 0.1875, 0.1875, 0.375, 0.1875, 0.8125, 0, 0.1875, 0.8125, 0, 0.1875, 0.1875, 0.375, 0.1875, 0.1875, 0, 0.1875)
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_0g2wt"]
+_surfaces = [{
+"aabb": AABB(0.25, 0, 0.25, 0.5, 0.25, 0.5),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAwAAAAIAAgABAAQABQAAAAMABQABAAAAAwACAAYABgAFAAMABgACAAQABwABAAUABwAFAAYAAQAHAAQABAAHAAYA"),
+"name": "material_0",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("////////AAD/////AAAAAP//AAD//wAAAAAAAP//AAD//wAAAAAAAAAA/////wAAAAAAAAAAAAAAAP//AAAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_jqvnl"]
+resource_name = "Sketchfab_Scene_Object_2"
+_surfaces = [{
+"aabb": AABB(0.25, 0, 0.25, 0.5, 0.25, 0.5),
+"attribute_data": PackedByteArray("AAD/n/8f/58AAP+P/x//j/8//5//X/+f/z//j/9f/4//H/+//z//v/8f/5//P/+f/z//v/9f/7//P/+f/1//n/9f/5//f/+f/1//j/9//4//H/+f/z//n/8f/4//P/+P"),
+"format": 34896613399,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAgABAAMABAAFAAYABgAFAAcACAAJAAoACgAJAAsADAANAA4ADgANAA8AEAARABIAEgARABMAFAAVABYAFgAVABcA"),
+"material": SubResource("StandardMaterial3D_shlcl"),
+"name": "material_0",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("/////////z//////AAD/P///AAD///8///8AAAAA/z8AAP//AAD/PwAA//////8/AAAAAAAA/z8AAAAA////PwAA//8AAP8//////wAA/z8AAP//////P/////////8/AAAAAP///z///wAA////PwAAAAAAAP8///8AAAAA/z8AAP/////+f/////////5/AAAAAP///n///wAA///+f/////8AAAAAAAD//wAAAAD//wAAAAAAAAAAAAAAAAAA/38AAP9/AAD/fwAA/38AAP9/////f////3////9///////9/////f////3////9/AAD/fwAA/38AAP9/AAD/f/9/////f////3////9/////f////3////9/////f///")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_0g2wt")
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_df84g"]
+data = PackedVector3Array(0.75, 0.25, 0.75, 0.75, 0.25, 0.25, 0.75, 0, 0.75, 0.75, 0, 0.75, 0.75, 0.25, 0.25, 0.75, 0, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25, 0.75, 0.25, 0, 0.25, 0.25, 0, 0.25, 0.25, 0.25, 0.75, 0.25, 0, 0.75, 0.25, 0.25, 0.25, 0.75, 0.25, 0.25, 0.25, 0.25, 0.75, 0.25, 0.25, 0.75, 0.75, 0.25, 0.25, 0.75, 0.25, 0.75, 0.25, 0, 0.75, 0.75, 0, 0.75, 0.25, 0, 0.25, 0.25, 0, 0.25, 0.75, 0, 0.75, 0.75, 0, 0.25, 0.25, 0.25, 0.75, 0.75, 0.25, 0.75, 0.25, 0, 0.75, 0.25, 0, 0.75, 0.75, 0.25, 0.75, 0.75, 0, 0.75, 0.75, 0.25, 0.25, 0.25, 0.25, 0.25, 0.75, 0, 0.25, 0.75, 0, 0.25, 0.25, 0.25, 0.25, 0.25, 0, 0.25)
+
+[node name="Sketchfab_Scene" type="Node3D" unique_id=1953192041]
+
+[node name="Sketchfab_model" type="Node3D" parent="." unique_id=102657436]
+transform = Transform3D(1, 0, 0, 0, 2.220446e-16, 1, 0, -1, 2.220446e-16, 0, 0, 0)
+
+[node name="root" type="Node3D" parent="Sketchfab_model" unique_id=2030924563]
+
+[node name="GLTF_SceneRootNode" type="Node3D" parent="Sketchfab_model/root" unique_id=1541669309]
+transform = Transform3D(1, 0, 0, 0, 2.220446e-16, -1, 0, 1, 2.220446e-16, 0, 0, 0)
+
+[node name="b3905edb-2588-0895-b951-2947a41125b7_0" type="Node3D" parent="Sketchfab_model/root/GLTF_SceneRootNode" unique_id=2008716288]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0625, 1, 0.5)
+
+[node name="Object_4" type="MeshInstance3D" parent="Sketchfab_model/root/GLTF_SceneRootNode/b3905edb-2588-0895-b951-2947a41125b7_0" unique_id=1292402498]
+mesh = SubResource("ArrayMesh_dn74l")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Sketchfab_model/root/GLTF_SceneRootNode/b3905edb-2588-0895-b951-2947a41125b7_0/Object_4" unique_id=5288162]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Sketchfab_model/root/GLTF_SceneRootNode/b3905edb-2588-0895-b951-2947a41125b7_0/Object_4/StaticBody3D" unique_id=10160033]
+shape = SubResource("ConcavePolygonShape3D_q4qpl")
+
+[node name="453c3e8c-062f-3415-6f58-034fcf7cfbc7_1" type="Node3D" parent="Sketchfab_model/root/GLTF_SceneRootNode" unique_id=1065539180]
+
+[node name="Object_6" type="MeshInstance3D" parent="Sketchfab_model/root/GLTF_SceneRootNode/453c3e8c-062f-3415-6f58-034fcf7cfbc7_1" unique_id=19405904]
+mesh = SubResource("ArrayMesh_ap112")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Sketchfab_model/root/GLTF_SceneRootNode/453c3e8c-062f-3415-6f58-034fcf7cfbc7_1/Object_6" unique_id=1541686554]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Sketchfab_model/root/GLTF_SceneRootNode/453c3e8c-062f-3415-6f58-034fcf7cfbc7_1/Object_6/StaticBody3D" unique_id=1263514259]
+shape = SubResource("ConcavePolygonShape3D_o58hd")
+
+[node name="5f5e232f-a8fb-ba83-73c1-02a6873047da_2" type="Node3D" parent="Sketchfab_model/root/GLTF_SceneRootNode" unique_id=641870362]
+
+[node name="Object_8" type="MeshInstance3D" parent="Sketchfab_model/root/GLTF_SceneRootNode/5f5e232f-a8fb-ba83-73c1-02a6873047da_2" unique_id=1449416067]
+mesh = SubResource("ArrayMesh_jqvnl")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Sketchfab_model/root/GLTF_SceneRootNode/5f5e232f-a8fb-ba83-73c1-02a6873047da_2/Object_8" unique_id=294247189]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Sketchfab_model/root/GLTF_SceneRootNode/5f5e232f-a8fb-ba83-73c1-02a6873047da_2/Object_8/StaticBody3D" unique_id=1672548759]
+shape = SubResource("ConcavePolygonShape3D_df84g")
