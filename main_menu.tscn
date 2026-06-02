@@ -1,0 +1,126 @@
+[gd_scene format=3 uid="uid://bdjftt68fl0fh"]
+
+[ext_resource type="Script" uid="uid://but15miuqyo04" path="res://main_menu.gd" id="1_06t4h"]
+[ext_resource type="FontFile" uid="uid://7lmtr87lhw67" path="res://Progetto_OnlyUp_Assets/05_Fonts/Bungee/Bungee-Regular.ttf" id="2_7vrkn"]
+[ext_resource type="Texture2D" uid="uid://mrl7e55ed4cy" path="res://Progetto_OnlyUp_Assets/06_Icons/ChatGPT_Image_2_giu_2026__19_06_42-removebg-preview.png" id="3_fu7sn"]
+[ext_resource type="FontFile" uid="uid://b8ytaj6sa1qcb" path="res://Progetto_OnlyUp_Assets/05_Fonts/gotham-similar-fonts/gotham-similar-fonts/trueno/TruenoRg.otf" id="4_jix8l"]
+[ext_resource type="Texture2D" uid="uid://dup8prnnt5lxf" path="res://Progetto_OnlyUp_Assets/06_Icons/ChatGPT_Image_2_giu_2026__21_49_22-removebg-preview.png" id="5_glbon"]
+
+[node name="MainMenu" type="Control" unique_id=1674711187]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_06t4h")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=559811260]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_top = 7.0
+offset_right = 3.0
+offset_bottom = 7.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1, 0.9995025)
+color = Color(1, 1, 1, 0)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1117960353]
+layout_mode = 0
+offset_left = 90.0
+offset_top = 230.0
+offset_right = 241.0
+offset_bottom = 362.0
+scale = Vector2(1.25, 1.25)
+
+[node name="PlayButton" type="Button" parent="VBoxContainer" unique_id=298178444]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_7vrkn")
+theme_override_font_sizes/font_size = 42
+text = "Gioca"
+
+[node name="ExitButton" type="Button" parent="VBoxContainer" unique_id=1092046858]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_7vrkn")
+theme_override_font_sizes/font_size = 42
+text = "Esci"
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="." unique_id=287453020]
+layout_mode = 0
+offset_left = 1079.0001
+offset_top = 580.00006
+offset_right = 1587.0001
+offset_bottom = 1088.0
+rotation = 3.1415927
+scale = Vector2(-0.14258388, -0.1335809)
+
+[node name="CreditsButton" type="Button" parent="VBoxContainer2" unique_id=18406280]
+layout_mode = 2
+theme_override_icons/icon = ExtResource("3_fu7sn")
+flat = true
+
+[node name="CreditsPanel" type="Panel" parent="." unique_id=222456289]
+layout_mode = 0
+offset_left = 280.0
+offset_top = 90.0
+offset_right = 880.0
+offset_bottom = 520.0
+
+[node name="CreditsBox" type="VBoxContainer" parent="CreditsPanel" unique_id=1659420218]
+custom_minimum_size = Vector2(540, 400)
+layout_mode = 0
+offset_left = 30.0
+offset_top = 15.0
+offset_right = 570.0
+offset_bottom = 494.0
+theme_override_constants/separation = 8
+metadata/_edit_use_anchors_ = true
+
+[node name="TitleLabel" type="Label" parent="CreditsPanel/CreditsBox" unique_id=101125615]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_7vrkn")
+theme_override_font_sizes/font_size = 28
+text = "CREDITI"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CreditsLabel" type="Label" parent="CreditsPanel/CreditsBox" unique_id=1430077237]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_jix8l")
+theme_override_font_sizes/font_size = 17
+text = "Gioco creato da:
+NightMer / Harpreet Singh
+Dani J / Daniele Jaramillo
+
+NightMer / Harpreet Singh
+Ideatore del gioco
+Game Design
+Level Design
+Programmazione
+
+Dani J / Daniele Jaramillo
+Level Design
+Programmazione
+
+Grazie per aver giocato!"
+
+[node name="CloseCreditsButton" type="Button" parent="CreditsPanel/CreditsBox" unique_id=1433170995]
+custom_minimum_size = Vector2(200, 38)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_7vrkn")
+text = "Chiudi"
+
+[node name="GameLogo" type="TextureRect" parent="." unique_id=964536353]
+layout_mode = 0
+offset_left = 25.0
+offset_top = 45.0
+offset_right = 455.0
+offset_bottom = 225.0
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("5_glbon")
+expand_mode = 1
+stretch_mode = 5
