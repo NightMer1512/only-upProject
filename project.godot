@@ -19,6 +19,10 @@ run/main_scene="uid://bs8kva4yevh"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
 
+[editor]
+
+version_control/plugin_name="Terrainy"
+
 [filesystem]
 
 import/blender/enabled=false

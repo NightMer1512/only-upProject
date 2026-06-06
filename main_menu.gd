@@ -9,6 +9,8 @@ extends Control
 @onready var title_label = $CreditsPanel/CreditsBox/TitleLabel
 @onready var close_credits_button = $CreditsPanel/CreditsBox/CloseCreditsButton
 
+@onready var button_click_sound = $ButtonClickSound
+
 func _ready():
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
@@ -29,7 +31,16 @@ func _ready():
 	credits_button.pressed.connect(_on_credits_pressed)
 	close_credits_button.pressed.connect(_on_close_credits_pressed)
 
+func play_click_sound():
+	if button_click_sound:
+		button_click_sound.play()
+
 func _on_play_pressed():
+	play_click_sound()
+
+	# Aspetta un attimo così il suono del click non viene tagliato
+	await get_tree().create_timer(0.15).timeout
+
 	var main = get_tree().current_scene
 
 	var menu_camera = main.get_node_or_null("MenuCamera3D")
@@ -48,9 +59,15 @@ func _on_play_pressed():
 	queue_free()
 
 func _on_exit_pressed():
+	play_click_sound()
+
+	# Aspetta un attimo prima di chiudere, così si sente il click
+	await get_tree().create_timer(0.15).timeout
+
 	get_tree().quit()
 
 func _on_credits_pressed():
+	play_click_sound()
 	print("BOTTONE CREDITI PREMUTO")
 
 	# Mostra il pannello crediti
@@ -64,6 +81,8 @@ func _on_credits_pressed():
 	$VBoxContainer2.visible = false
 
 func _on_close_credits_pressed():
+	play_click_sound()
+
 	# Nasconde il pannello crediti
 	credits_panel.visible = false
 

@@ -15,16 +15,25 @@ var spawn_position: Vector3
 var camera_rotation := 0.0
 var is_hanging := false
 var is_climbing := false
+var was_on_floor := false
+var can_play_land_sound := false
 
 @onready var spring_arm = $SpringArm3D
 @onready var anim = $Human_Player_Animations/AnimationPlayer
 @onready var ledge_ray = $LedgeRay
+
+@onready var jump_sound = $JumpSound
+@onready var climb_sound = $ClimbSound
+@onready var land_sound = $LandSound
 
 func _ready():
 	spawn_position = global_position
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	anim.speed_scale = 1.0
 	play_anim_safe(idle_anim)
+	was_on_floor = is_on_floor()
+	await get_tree().create_timer(0.3).timeout
+	can_play_land_sound = true
 
 func _unhandled_input(event):
 	if event is InputEventMouseMotion:
@@ -44,6 +53,10 @@ func play_anim_safe(name: String) -> void:
 	else:
 		print("Animazione non trovata: ", name)
 
+func play_sound_safe(sound_player: AudioStreamPlayer3D) -> void:
+	if sound_player:
+		sound_player.play()
+
 func _physics_process(delta):
 	if is_climbing:
 		velocity = Vector3.ZERO
@@ -58,6 +71,8 @@ func _physics_process(delta):
 		if Input.is_action_just_pressed("jump"):
 			is_hanging = false
 			is_climbing = true
+
+			play_sound_safe(climb_sound)
 
 			anim.speed_scale = 1.0
 			play_anim_safe(climb_anim)
@@ -89,6 +104,7 @@ func _physics_process(delta):
 		velocity.y = jump_velocity
 		anim.speed_scale = 1.0
 		play_anim_safe("Jump_Start")
+		play_sound_safe(jump_sound)
 
 	var input_dir = Input.get_vector(
 		"move_left",
@@ -130,7 +146,15 @@ func _physics_process(delta):
 		velocity = Vector3.ZERO
 		is_hanging = false
 		is_climbing = false
+		was_on_floor = false
 		anim.speed_scale = 1.0
 		play_anim_safe(idle_anim)
+
+	var on_floor_now = is_on_floor()
+
+	if can_play_land_sound and on_floor_now and not was_on_floor:
+		play_sound_safe(land_sound)
+
+	was_on_floor = on_floor_now
 
 	move_and_slide()

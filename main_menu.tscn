@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://mrl7e55ed4cy" path="res://Progetto_OnlyUp_Assets/06_Icons/ChatGPT_Image_2_giu_2026__19_06_42-removebg-preview.png" id="3_fu7sn"]
 [ext_resource type="FontFile" uid="uid://b8ytaj6sa1qcb" path="res://Progetto_OnlyUp_Assets/05_Fonts/gotham-similar-fonts/gotham-similar-fonts/trueno/TruenoRg.otf" id="4_jix8l"]
 [ext_resource type="Texture2D" uid="uid://dup8prnnt5lxf" path="res://Progetto_OnlyUp_Assets/06_Icons/ChatGPT_Image_2_giu_2026__21_49_22-removebg-preview.png" id="5_glbon"]
+[ext_resource type="AudioStream" uid="uid://fy0gm67m3kcl" path="res://Progetto_OnlyUp_Assets/03_Suoni_e_Musica/Audio_Jump_in_the_Night/Audio_Jump_in_the_Night/button_click.wav" id="6_nlkkf"]
 
 [node name="MainMenu" type="Control" unique_id=1674711187]
 layout_mode = 3
@@ -124,3 +125,7 @@ scale = Vector2(0.8, 0.8)
 texture = ExtResource("5_glbon")
 expand_mode = 1
 stretch_mode = 5
+
+[node name="ButtonClickSound" type="AudioStreamPlayer" parent="." unique_id=1164694231]
+stream = ExtResource("6_nlkkf")
+volume_db = -4.0
