@@ -94,6 +94,7 @@
 [ext_resource type="PackedScene" uid="uid://cxe6tgi2fdynl" path="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/Other/compass.tscn" id="91_n5t1e"]
 [ext_resource type="PackedScene" uid="uid://sk6lnfwujv5g" path="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/Other/skull.tscn" id="92_53bls"]
 [ext_resource type="PackedScene" uid="uid://dak8wlvk06fdo" path="res://Progetto_OnlyUp_Assets/unexpected_invader_at_persephones_island.glb" id="94_lwnsi"]
+[ext_resource type="AudioStream" uid="uid://by1yjws2d416p" path="res://Progetto_OnlyUp_Assets/03_Suoni_e_Musica/Audio_Jump_in_the_Night/Scott & Brendo _ One More Time (feat. Travis Van Hoff)_320k (Backing Track) (MDX v2 Voc FT).mp3" id="95_41lik"]
 
 [sub_resource type="PhysicalSkyMaterial" id="PhysicalSkyMaterial_ntx8l"]
 rayleigh_color = Color(0.13725491, 0.44705883, 0.72156864, 1)
@@ -807,3 +808,7 @@ current = true
 
 [node name="background" parent="." unique_id=928461474 instance=ExtResource("94_lwnsi")]
 transform = Transform3D(-21.918556, 0, -44.9397, 0, 50, 0, 44.9397, 0, -21.918556, 1399.3923, -5.5041885, 0)
+
+[node name="GameMusic" type="AudioStreamPlayer" parent="." unique_id=883487262]
+stream = ExtResource("95_41lik")
+volume_db = -18.0

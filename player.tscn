@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://v1udlchhmhid" path="res://Progetto_OnlyUp_Assets/02_Personaggio/human_player_animations.tscn" id="2_onrkg"]
 [ext_resource type="AudioStream" uid="uid://68qgb82e0ga6" path="res://Progetto_OnlyUp_Assets/03_Suoni_e_Musica/Audio_Jump_in_the_Night/Audio_Jump_in_the_Night/jump.wav" id="3_sweqy"]
 [ext_resource type="AudioStream" uid="uid://boi376g5bfc6j" path="res://Progetto_OnlyUp_Assets/03_Suoni_e_Musica/Audio_Jump_in_the_Night/Audio_Jump_in_the_Night/climb.wav" id="4_2hs0m"]
-[ext_resource type="AudioStream" uid="uid://dodfin4oomoix" path="res://Progetto_OnlyUp_Assets/03_Suoni_e_Musica/Audio_Jump_in_the_Night/Audio_Jump_in_the_Night/land.wav" id="5_1jxqw"]
+[ext_resource type="AudioStream" uid="uid://bddfp6yswa4gi" path="res://Progetto_OnlyUp_Assets/03_Suoni_e_Musica/Audio_Jump_in_the_Night/closing-glider.mp3" id="5_sweqy"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_sh265"]
 
@@ -41,4 +41,5 @@ stream = ExtResource("3_sweqy")
 stream = ExtResource("4_2hs0m")
 
 [node name="LandSound" type="AudioStreamPlayer3D" parent="." unique_id=453453881]
-stream = ExtResource("5_1jxqw")
+stream = ExtResource("5_sweqy")
+volume_db = -14.0

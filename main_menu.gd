@@ -10,10 +10,19 @@ extends Control
 @onready var close_credits_button = get_node_or_null("CreditsPanel/CreditsBox/CloseCreditsButton")
 
 @onready var button_click_sound = get_node_or_null("ButtonClickSound")
+@onready var menu_music = get_node_or_null("MenuMusic")
 
 func _ready():
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+
+	# Fa partire la musica del menu
+	if menu_music:
+		menu_music.volume_db = -14
+		if not menu_music.playing:
+			menu_music.play()
+	else:
+		print("ERRORE: MenuMusic non trovato")
 
 	# Il pannello crediti parte nascosto
 	if credits_panel:
@@ -100,6 +109,18 @@ func play_click_sound():
 	if button_click_sound:
 		button_click_sound.play()
 
+func stop_menu_music():
+	if menu_music:
+		menu_music.stop()
+
+func start_game_music(main):
+	var game_music = main.get_node_or_null("GameMusic")
+	if game_music:
+		game_music.volume_db = -14
+		game_music.play()
+	else:
+		print("ERRORE: GameMusic non trovato nel main.tscn")
+
 func _on_play_pressed():
 	play_click_sound()
 
@@ -118,6 +139,12 @@ func _on_play_pressed():
 		player_camera.make_current()
 	else:
 		print("ERRORE: Camera player non trovata")
+
+	# Ferma la musica del menu
+	stop_menu_music()
+
+	# Fa partire la musica del gameplay
+	start_game_music(main)
 
 	get_tree().paused = false
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED

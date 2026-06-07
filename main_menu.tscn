@@ -6,6 +6,7 @@
 [ext_resource type="FontFile" uid="uid://b8ytaj6sa1qcb" path="res://Progetto_OnlyUp_Assets/05_Fonts/gotham-similar-fonts/gotham-similar-fonts/trueno/TruenoRg.otf" id="4_jix8l"]
 [ext_resource type="Texture2D" uid="uid://dup8prnnt5lxf" path="res://Progetto_OnlyUp_Assets/06_Icons/ChatGPT_Image_2_giu_2026__21_49_22-removebg-preview.png" id="5_glbon"]
 [ext_resource type="AudioStream" uid="uid://fy0gm67m3kcl" path="res://Progetto_OnlyUp_Assets/03_Suoni_e_Musica/Audio_Jump_in_the_Night/Audio_Jump_in_the_Night/button_click.wav" id="6_nlkkf"]
+[ext_resource type="AudioStream" uid="uid://bgvupt8cqh0pe" path="res://Progetto_OnlyUp_Assets/03_Suoni_e_Musica/Audio_Jump_in_the_Night/audio [music].mp3" id="7_qe12f"]
 
 [node name="MainMenu" type="Control" unique_id=1674711187]
 layout_mode = 3
@@ -129,3 +130,8 @@ stretch_mode = 5
 [node name="ButtonClickSound" type="AudioStreamPlayer" parent="." unique_id=1164694231]
 stream = ExtResource("6_nlkkf")
 volume_db = -4.0
+
+[node name="MenuMusic" type="AudioStreamPlayer" parent="." unique_id=1242342314]
+stream = ExtResource("7_qe12f")
+volume_db = -16.0
+autoplay = true

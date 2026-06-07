@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bgvupt8cqh0pe"
+path="res://.godot/imported/audio [music].mp3-c26295ab2c22063dbf2eea2dd41ae589.mp3str"
+
+[deps]
+
+source_file="res://Progetto_OnlyUp_Assets/03_Suoni_e_Musica/Audio_Jump_in_the_Night/audio [music].mp3"
+dest_files=["res://.godot/imported/audio [music].mp3-c26295ab2c22063dbf2eea2dd41ae589.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
