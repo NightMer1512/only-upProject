@@ -10,13 +10,23 @@ extends CharacterBody3D
 @export var climb_anim := "Jump_Start"
 @export var fall_anim := "Fall"
 
+# Nuova arrampicata
+@export var climb_speed := 3.8
+@export var climb_duration := 0.55
+@export var climb_forward_amount := 0.35
+@export var ledge_grab_cooldown_time := 0.55
+
 var gravity: float = ProjectSettings.get_setting("physics/3d/default_gravity")
 var spawn_position: Vector3
 var camera_rotation := 0.0
+
 var is_hanging := false
 var is_climbing := false
+var climb_timer := 0.0
+
 var was_on_floor := false
 var can_play_land_sound := false
+var ledge_grab_cooldown := 0.0
 
 @onready var spring_arm = $SpringArm3D
 @onready var anim = $Human_Player_Animations/AnimationPlayer
@@ -31,7 +41,9 @@ func _ready():
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	anim.speed_scale = 1.0
 	play_anim_safe(idle_anim)
+
 	was_on_floor = is_on_floor()
+
 	await get_tree().create_timer(0.3).timeout
 	can_play_land_sound = true
 
@@ -45,64 +57,113 @@ func _unhandled_input(event):
 		camera_rotation = clamp(camera_rotation, -1.0, 0.7)
 		spring_arm.rotation.x = camera_rotation
 
-func play_anim_safe(name: String) -> void:
+func play_anim_safe(anim_name: String) -> void:
 	if anim == null:
 		print("ERRORE: AnimationPlayer non trovato")
 		return
 
-	if anim.has_animation(name):
-		if anim.current_animation != name:
-			anim.play(name)
+	if anim.has_animation(anim_name):
+		if anim.current_animation != anim_name:
+			anim.play(anim_name)
 	else:
-		print("Animazione non trovata: ", name)
+		print("Animazione non trovata: ", anim_name)
 
 func play_sound_safe(sound_player: AudioStreamPlayer3D) -> void:
 	if sound_player:
 		sound_player.play()
 
-func _physics_process(delta):
+func start_climb():
 	if is_climbing:
-		velocity = Vector3.ZERO
-		move_and_slide()
 		return
 
+	is_hanging = false
+	is_climbing = true
+	climb_timer = climb_duration
+	ledge_grab_cooldown = ledge_grab_cooldown_time
+
+	velocity = Vector3.ZERO
+
+	play_sound_safe(climb_sound)
+
+	anim.speed_scale = 1.0
+	play_anim_safe(climb_anim)
+
+func finish_climb():
+	is_climbing = false
+	is_hanging = false
+	velocity = Vector3.ZERO
+
+	# Piccolo spostamento in avanti solo se non c'è collisione
+	var forward_dir = -transform.basis.z.normalized()
+	var steps := 5
+	var step_amount := climb_forward_amount / float(steps)
+
+	for i in range(steps):
+		var motion = forward_dir * step_amount
+
+		if not test_move(global_transform, motion):
+			global_position += motion
+		else:
+			break
+
+	anim.speed_scale = 1.0
+	play_anim_safe(idle_anim)
+
+func _physics_process(delta):
+	if ledge_grab_cooldown > 0.0:
+		ledge_grab_cooldown -= delta
+
+	# -------------------------
+	# ARRAMPICATA NUOVA
+	# -------------------------
+	if is_climbing:
+		climb_timer -= delta
+
+		velocity.x = 0
+		velocity.z = 0
+		velocity.y = climb_speed
+
+		move_and_slide()
+
+		if climb_timer <= 0.0:
+			finish_climb()
+
+		return
+
+	# -------------------------
+	# APPESO AL BORDO
+	# -------------------------
 	if is_hanging:
 		velocity = Vector3.ZERO
 		anim.speed_scale = 1.0
 		play_anim_safe(hang_anim)
 
 		if Input.is_action_just_pressed("jump"):
-			is_hanging = false
-			is_climbing = true
-
-			play_sound_safe(climb_sound)
-
-			anim.speed_scale = 1.0
-			play_anim_safe(climb_anim)
-
-			await get_tree().create_timer(0.45).timeout
-
-			global_position.y += 1.2
-			global_position += -transform.basis.z * 0.8
-
-			velocity = Vector3.ZERO
-			is_climbing = false
-			anim.speed_scale = 1.0
-			play_anim_safe(idle_anim)
+			start_climb()
 
 		move_and_slide()
 		return
 
+	# -------------------------
+	# GRAVITÀ
+	# -------------------------
 	if not is_on_floor():
 		velocity.y -= gravity * delta
 
-	if not is_on_floor() and velocity.y < 0 and ledge_ray.is_colliding():
+	# -------------------------
+	# AGGANCIO AL BORDO
+	# -------------------------
+	if not is_on_floor() and velocity.y < 0 and ledge_ray.is_colliding() and ledge_grab_cooldown <= 0.0:
 		is_hanging = true
 		velocity = Vector3.ZERO
 		anim.speed_scale = 1.0
 		play_anim_safe(hang_anim)
+		move_and_slide()
 		return
 
+	# -------------------------
+	# SALTO
+	# -------------------------
 	if Input.is_action_just_pressed("jump") and is_on_floor():
 		velocity.y = jump_velocity
 		anim.speed_scale = 1.0
@@ -144,12 +205,17 @@ func _physics_process(delta):
 		else:
 			play_anim_safe("Jump")
 
+	# -------------------------
+	# RESET SE CADE
+	# -------------------------
 	if global_position.y < -10:
 		global_position = spawn_position
 		velocity = Vector3.ZERO
 		is_hanging = false
 		is_climbing = false
+		climb_timer = 0.0
 		was_on_floor = false
+		ledge_grab_cooldown = ledge_grab_cooldown_time
 		anim.speed_scale = 1.0
 		play_anim_safe(idle_anim)
 
