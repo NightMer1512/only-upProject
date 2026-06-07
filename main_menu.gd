@@ -25,11 +25,47 @@ func _ready():
 	title_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	title_label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 
+	# Sistema solo crediti e pannello
+	fix_credits_layout()
+
 	# Collega i bottoni
 	play_button.pressed.connect(_on_play_pressed)
 	exit_button.pressed.connect(_on_exit_pressed)
 	credits_button.pressed.connect(_on_credits_pressed)
 	close_credits_button.pressed.connect(_on_close_credits_pressed)
+
+func _notification(what):
+	if what == NOTIFICATION_RESIZED:
+		fix_credits_layout()
+
+func fix_credits_layout():
+	# -------------------------
+	# TASTO CREDITI IN BASSO A DESTRA
+	# -------------------------
+	$VBoxContainer2.anchor_left = 1.0
+	$VBoxContainer2.anchor_top = 1.0
+	$VBoxContainer2.anchor_right = 1.0
+	$VBoxContainer2.anchor_bottom = 1.0
+
+	$VBoxContainer2.offset_left = -95
+	$VBoxContainer2.offset_top = -95
+	$VBoxContainer2.offset_right = -25
+	$VBoxContainer2.offset_bottom = -25
+
+	credits_button.custom_minimum_size = Vector2(70, 70)
+
+	# -------------------------
+	# PANNELLO CREDITI CENTRATO
+	# -------------------------
+	credits_panel.anchor_left = 0.5
+	credits_panel.anchor_top = 0.5
+	credits_panel.anchor_right = 0.5
+	credits_panel.anchor_bottom = 0.5
+
+	credits_panel.offset_left = -300
+	credits_panel.offset_top = -215
+	credits_panel.offset_right = 300
+	credits_panel.offset_bottom = 215
 
 func play_click_sound():
 	if button_click_sound:
@@ -70,6 +106,8 @@ func _on_credits_pressed():
 	play_click_sound()
 	print("BOTTONE CREDITI PREMUTO")
 
+	fix_credits_layout()
+
 	# Mostra il pannello crediti
 	credits_panel.visible = true
 	credits_panel.show()
@@ -90,3 +128,5 @@ func _on_close_credits_pressed():
 	game_logo.visible = true
 	$VBoxContainer.visible = true
 	$VBoxContainer2.visible = true
+
+	fix_credits_layout()

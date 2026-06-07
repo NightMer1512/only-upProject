@@ -36,6 +36,9 @@ func _ready():
 	can_play_land_sound = true
 
 func _unhandled_input(event):
+	if event.is_action_pressed("ui_cance"):
+		get_tree().quit()
+
 	if event is InputEventMouseMotion:
 		rotate_y(-event.relative.x * mouse_sensitivity)
 		camera_rotation -= event.relative.y * mouse_sensitivity
