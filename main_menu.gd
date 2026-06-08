@@ -117,7 +117,9 @@ func start_game_music(main):
 	var game_music = main.get_node_or_null("GameMusic")
 	if game_music:
 		game_music.volume_db = -14
-		game_music.play()
+		if not game_music.playing:
+			game_music.play()
+		game_music.stream_paused = false
 	else:
 		print("ERRORE: GameMusic non trovato nel main.tscn")
 
@@ -146,8 +148,14 @@ func _on_play_pressed():
 	# Fa partire la musica del gameplay
 	start_game_music(main)
 
-	get_tree().paused = false
-	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+	# Dice a main.gd che il gioco è iniziato
+	# Così Esc potrà aprire il menu pausa
+	if main.has_method("start_game"):
+		main.start_game()
+	else:
+		get_tree().paused = false
+		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+
 	queue_free()
 
 func _on_exit_pressed():

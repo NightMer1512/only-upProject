@@ -95,6 +95,7 @@
 [ext_resource type="PackedScene" uid="uid://sk6lnfwujv5g" path="res://Progetto_OnlyUp_Assets/01_Modelli_Mappa/Other/skull.tscn" id="92_53bls"]
 [ext_resource type="PackedScene" uid="uid://dak8wlvk06fdo" path="res://Progetto_OnlyUp_Assets/unexpected_invader_at_persephones_island.glb" id="94_lwnsi"]
 [ext_resource type="AudioStream" uid="uid://by1yjws2d416p" path="res://Progetto_OnlyUp_Assets/03_Suoni_e_Musica/Audio_Jump_in_the_Night/Scott & Brendo _ One More Time (feat. Travis Van Hoff)_320k (Backing Track) (MDX v2 Voc FT).mp3" id="95_41lik"]
+[ext_resource type="FontFile" uid="uid://7lmtr87lhw67" path="res://Progetto_OnlyUp_Assets/05_Fonts/Bungee/Bungee-Regular.ttf" id="96_jbvwl"]
 
 [sub_resource type="PhysicalSkyMaterial" id="PhysicalSkyMaterial_ntx8l"]
 rayleigh_color = Color(0.13725491, 0.44705883, 0.72156864, 1)
@@ -807,8 +808,54 @@ transform = Transform3D(-1, 2.7015124e-08, -8.3144e-08, 0, 0.95105654, 0.309017,
 current = true
 
 [node name="background" parent="." unique_id=928461474 instance=ExtResource("94_lwnsi")]
-transform = Transform3D(-21.918556, 0, -44.9397, 0, 50, 0, 44.9397, 0, -21.918556, 1399.3923, -5.5041885, 0)
+transform = Transform3D(-21.918556, 0, -44.9397, 0, 50, 0, 44.9397, 0, -21.918556, 1398.3711, -6.9796524, -0.9737091)
 
 [node name="GameMusic" type="AudioStreamPlayer" parent="." unique_id=883487262]
 stream = ExtResource("95_41lik")
 volume_db = -18.0
+
+[node name="PauseCanvas" type="CanvasLayer" parent="." unique_id=153943157]
+
+[node name="PauseMenu" type="Control" parent="PauseCanvas" unique_id=505981824]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PauseBackground" type="ColorRect" parent="PauseCanvas/PauseMenu" unique_id=1400305138]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.6)
+
+[node name="PauseBox" type="VBoxContainer" parent="PauseCanvas/PauseMenu" unique_id=69581225]
+process_mode = 3
+layout_mode = 1
+offset_left = 2.0
+offset_top = 2.0
+offset_right = 302.0
+offset_bottom = 252.0
+
+[node name="PauseTitle" type="Label" parent="PauseCanvas/PauseMenu/PauseBox" unique_id=886736183]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("96_jbvwl")
+theme_override_font_sizes/font_size = 24
+text = "PAUSA"
+horizontal_alignment = 1
+
+[node name="ResumeButton" type="Button" parent="PauseCanvas/PauseMenu/PauseBox" unique_id=1010142201]
+layout_mode = 2
+text = "Riprendi"
+
+[node name="RestartButton" type="Button" parent="PauseCanvas/PauseMenu/PauseBox" unique_id=2144071598]
+layout_mode = 2
+text = "Menu"
+
+[node name="ExitButton" type="Button" parent="PauseCanvas/PauseMenu/PauseBox" unique_id=1398824934]
+layout_mode = 2
+text = "Esci dal gioco"

@@ -28,6 +28,9 @@ var was_on_floor := false
 var can_play_land_sound := false
 var ledge_grab_cooldown := 0.0
 
+# Serve per bloccare il player quando il menu pausa è aperto
+var controls_enabled := true
+
 @onready var spring_arm = $SpringArm3D
 @onready var anim = $Human_Player_Animations/AnimationPlayer
 @onready var ledge_ray = $LedgeRay
@@ -48,8 +51,8 @@ func _ready():
 	can_play_land_sound = true
 
 func _unhandled_input(event):
-	if event.is_action_pressed("ui_cance"):
-		get_tree().quit()
+	if not controls_enabled:
+		return
 
 	if event is InputEventMouseMotion:
 		rotate_y(-event.relative.x * mouse_sensitivity)
@@ -73,6 +76,9 @@ func play_sound_safe(sound_player: AudioStreamPlayer3D) -> void:
 		sound_player.play()
 
 func start_climb():
+	if not controls_enabled:
+		return
+
 	if is_climbing:
 		return
 
@@ -110,6 +116,14 @@ func finish_climb():
 	play_anim_safe(idle_anim)
 
 func _physics_process(delta):
+	if not controls_enabled:
+		velocity = Vector3.ZERO
+		anim.speed_scale = 1.0
+		if not is_hanging and not is_climbing:
+			play_anim_safe(idle_anim)
+		move_and_slide()
+		return
+
 	if ledge_grab_cooldown > 0.0:
 		ledge_grab_cooldown -= delta
 
